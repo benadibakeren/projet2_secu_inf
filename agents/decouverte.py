@@ -651,6 +651,46 @@ def _vers_json(actifs: dict) -> list[dict]:
     return sorted(sortie, key=lambda x: x["connexions_recues"], reverse=True)
 
 
+def construire_relations(inventaire: list[dict], liste_comptes: list[dict], graphe: nx.DiGraph) -> list[dict]:
+    """
+    Cartographie complète des relations entre utilisateurs, machines, applications et réseau.
+    Répond directement à l'objectif de relier toutes les familles d'actifs entre elles.
+    """
+    relations = []
+    internes = {a["ip"] for a in inventaire}
+
+    # 1. Relations compte utilisateur -> postes clients et serveurs d'authentification
+    for c in liste_comptes:
+        if c["type"] != "utilisateur":
+            continue
+        proto = ", ".join(c["protocoles"])
+        for ip in c["machines_sources"]:
+            relations.append({"source": f"utilisateur:{c['nom']}", "type_source": "utilisateur",
+                              "cible": ip, "type_cible": "machine",
+                              "relation": "ouvre_session_sur", "detail": proto, "poids": c["authentifications"]})
+        for srv in c["serveurs"]:
+            relations.append({"source": f"utilisateur:{c['nom']}", "type_source": "utilisateur",
+                              "cible": srv, "type_cible": "serveur",
+                              "relation": "s_authentifie_aupres_de", "detail": proto, "poids": c["authentifications"]})
+
+    # 2. Relations machine -> services et applications hébergées
+    for a in inventaire:
+        for p in a["ports_ouverts"]:
+            nom_srv = p["service"] or config.PORTS_INDICES.get(p["port"], f"port {p['port']}")
+            relations.append({"source": a["ip"], "type_source": "machine",
+                              "cible": f"{a['ip']}:{p['port']}/{p['protocole']}", "type_cible": "service",
+                              "relation": "expose_service", "detail": nom_srv, "poids": p["connexions"]})
+
+    # 3. Relations réseau entre machines internes
+    for src, dst, data in graphe.edges(data=True):
+        if src in internes and dst in internes and src != dst:
+            relations.append({"source": src, "type_source": "machine",
+                              "cible": dst, "type_cible": "machine",
+                              "relation": "communique_avec", "detail": "flux réseau interne",
+                              "poids": int(data.get("poids", 1))})
+    return relations
+
+
 def executer(dossier_zeek: Path | None = None, csvs: list[Path] | None = None,
              dossier_sortie: Path = config.DOSSIER_SORTIE) -> list[dict]:
     """
@@ -720,6 +760,10 @@ def executer(dossier_zeek: Path | None = None, csvs: list[Path] | None = None,
         for c in comptes.values()), key=lambda c: (c["type"] != "utilisateur", -c["authentifications"]))
     with open(dossier_sortie / "comptes.json", "w", encoding="utf-8") as f:
         json.dump(liste_comptes, f, indent=2, ensure_ascii=False)
+
+    relations = construire_relations(inventaire, liste_comptes, graphe)
+    with open(dossier_sortie / "relations.json", "w", encoding="utf-8") as f:
+        json.dump(relations, f, indent=2, ensure_ascii=False)
 
     # La vérité terrain est gardée À PART : les agents ne doivent pas la voir,
     # sinon ce serait de la triche. Elle sert seulement à évaluer le résultat final.

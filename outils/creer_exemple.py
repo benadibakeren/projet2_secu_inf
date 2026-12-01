@@ -65,14 +65,18 @@ def main():
     # L'attaquant vise le serveur web (comme les attaques web du jeudi)
     for _ in range(30):
         ajouter(ATTAQUANT, SERVEUR_WEB, 80, "tcp", "http")
-    # ... et fait un balayage de ports (beaucoup de ports fermés : état REJ)
-    for port in range(1, 40):
+    # ... et fait un balayage de ports (plus de 100 ports fermés : état REJ)
+    for port in range(1, 130):
         ajouter(ATTAQUANT, SERVEUR_WEB, port, "tcp", None, "REJ")
     ajouter(ATTAQUANT, SERVEUR_WEB, 22, "tcp", "ssh")
 
+    # Le poste 192.168.10.8 (compromis) balaie le serveur web sur plus de 100 ports
+    for port in range(1, 125):
+        ajouter("192.168.10.8", SERVEUR_WEB, port, "tcp", None, "REJ")
+
     ecrire_log("conn.log", champs, conn)
 
-    # Logiciels détectés par Zeek (bannières des serveurs et navigateurs)
+    # Logiciels détectés par Zeek (bannières des serveurs, navigateurs et outil offensif)
     ecrire_log("software.log",
                ["ts", "host", "host_p", "software_type", "name", "version.major",
                 "version.minor", "version.minor2", "version.minor3", "version.addl", "unparsed_version"],
@@ -80,13 +84,27 @@ def main():
                    [1499256000, SERVEUR_WEB, 80, "HTTP::SERVER", "Apache", 2, 4, 18, "-", "Ubuntu", "Apache/2.4.18 (Ubuntu)"],
                    [1499256000, SERVEUR_WEB, 22, "SSH::SERVER", "OpenSSH", 7, 2, "-", "-", "p2 Ubuntu-4ubuntu2.1", "OpenSSH_7.2p2"],
                    [1499256000, SERVEUR_UB12, 22, "SSH::SERVER", "OpenSSH", 5, 9, "-", "-", "p1 Debian-5ubuntu1", "OpenSSH_5.9p1"],
-                   [1499256000, "192.168.10.5", "-", "HTTP::BROWSER", "Firefox", 54, 0, "-", "-", "-", "Firefox/54.0"],
+                   [1499256000, "192.168.10.5", "-", "HTTP::BROWSER", "Firefox", 54, 0, "-", "-", "-",
+                    "Mozilla/5.0 (Windows NT 6.3; WOW64; rv:54.0) Gecko/20100101 Firefox/54.0"],
+                   [1499256000, "192.168.10.8", "-", "HTTP::BROWSER", "Nmap", 1, 0, "-", "-", "-",
+                    "Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)"],
                ])
 
-    # Résolutions DNS
+    # Résolutions DNS et annonces mDNS
     ecrire_log("dns.log", ["ts", "uid", "query", "answers"], [
         [1499256000, "D1", "webserver.local", SERVEUR_WEB],
         [1499256000, "D2", "dc.local", CONTROLEUR],
+        [1499256000, "D3", "ubuntu12srv._udisks-ssh._tcp.local", SERVEUR_UB12],
+    ])
+
+    # Authentifications Kerberos et NTLM (comptes utilisateurs et mouvement latéral)
+    ecrire_log("kerberos.log", ["ts", "uid", "id.orig_h", "id.resp_h", "client", "service", "success", "error_msg"], [
+        [1499256010, "K1", "192.168.10.8", CONTROLEUR, "cic2/TESTBED1", "krbtgt/TESTBED1", "T", "-"],
+        [1499256011, "K2", "192.168.10.5", CONTROLEUR, "cic3/TESTBED1", "ldap/dc.local", "T", "-"],
+        [1499256012, "K3", "192.168.10.14", CONTROLEUR, "admin_ad/TESTBED1", "cifs/dc.local", "T", "-"],
+    ])
+    ecrire_log("ntlm.log", ["ts", "uid", "id.orig_h", "id.resp_h", "username", "domainname", "hostname", "success"], [
+        [1499256020, "N1", "192.168.10.8", SERVEUR_WEB, "guest", "TESTBED1", "MITACS-PC2", "T"],
     ])
 
     print(f"Données d'exemple créées dans {DOSSIER}")

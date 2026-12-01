@@ -1,6 +1,6 @@
 # Rapport de recommandations
 
-Généré le 2026-11-28 par la chaîne d'agents, à partir du trafic de CICIDS2017 du 2017-07-06. Ce rapport a été produit avec l'aide d'une IA générative.
+Généré le 2026-12-01 par la chaîne d'agents, à partir du trafic de CICIDS2017 du 2017-07-06. Ce rapport a été produit avec l'aide d'une IA générative.
 
 ## Résumé
 
@@ -69,6 +69,23 @@ Bulletins des éditeurs qui corrigent des failles déjà exploitées (CISA KEV).
 
 *Et 55 autres groupes de bulletins, détaillés dans le tableau de bord.*
 
+## Base de connaissances des vulnérabilités détectées
+
+Catalogue consolidé sans doublon : **152 CVE prioritaires ou exploitées** sur le parc, dont **92** présentes dans CISA KEV et **20** utilisées par des campagnes de rançongiciels.
+
+| CVE | CVSS | KEV | EPSS | Machines touchées | Logiciels |
+| --- | --- | --- | --- | --- | --- |
+| CVE-2016-7256 | 8.8 | oui | 0.65 | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+| CVE-2017-0143 | 8.8 | oui | 0.93 | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+| CVE-2017-0144 | 8.8 | oui | 0.99 | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+| CVE-2017-0145 | 8.8 | oui | 0.90 | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+| CVE-2017-0146 | 8.8 | oui | 0.90 | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+| CVE-2017-0149 | 8.8 | oui | 0.28 | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+| CVE-2017-0148 | 8.1 | oui | - | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+| CVE-2016-7255 | 7.8 | oui | - | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+| CVE-2017-0001 | 7.8 | oui | - | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+| CVE-2017-0005 | 7.8 | oui | - | 6 (192.168.10.14, 192.168.10.15, 192.168.10.3, 192.168.10.5 ...) | Windows 10, Windows 7 SP1 |
+
 ## Plan d'action par actif
 
 ### 192.168.10.3 : Contrôleur de domaine (Critique, score 68.6)
@@ -78,6 +95,9 @@ Le contrôleur de domaine Windows Server 2016 présente plusieurs failles critiq
 **Constats établis par les règles**
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2017-8543, CVE-2016-7200, CVE-2016-7201, CVE-2016-7256, CVE-2017-0143. Bulletins de sécurité correspondants : MS16-129, MS16-132, MS17-010, MSRC CVE-2017-0143, MSRC CVE-2017-8543.
+- (court terme) Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les accès d'administration et renforcer la politique de mots de passe.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN serveur dédié (DMZ ou zone d'administration) avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
@@ -107,12 +127,16 @@ La machine Windows Vista SP2 montre des signes de compromission et possède plus
 - (immédiate) Isoler la machine du réseau, conserver ses journaux pour l'analyse, la réinstaller, puis changer les mots de passe des comptes utilisés dessus.
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2014-1776, CVE-2010-0249, CVE-2011-3402, CVE-2012-1889, CVE-2012-4792. Bulletins de sécurité correspondants : MS10-002, MS11-087, MS12-034, MS12-039, MS12-043, MS13-008, MS14-021.
 - (court terme) Remplacer Windows Vista SP2 par une version maintenue.
+- (court terme) Mettre à jour les applications exposées ou clientes (Firefox 52.0, Java 8 mise à jour 131) vers une version corrigée.
+- (court terme) Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les comptes cic2, guest et renforcer la politique de mots de passe.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
 *Priorité immédiate*
 
-- Isoler la station du réseau, sauvegarder les journaux pour analyse, réinstaller le système d’exploitation et changer tous les mots de passe des comptes locaux. *Des outils d’attaque ont été détectés dans le trafic et la machine a probablement compromis d’autres postes.*
+- Isoler la station du réseau, sauvegarder les journaux pour analyse, réinstaller le système d’exploitation et changer tous les mots de passe des comptes locaux. *Des outils d’attaque ont été détectés dans le trafic et la machine a balayé d'autres machines du réseau.*
 - Appliquer les correctifs de sécurité qui corrigent les vulnérabilités déjà exploitées : installer les bulletins MS14-021, MS10-002, MS11-087, MS12-034, MS12-039, MS12-043, MS13-008 ainsi que les correctifs disponibles listés (MS10-002, MS10-046, MS10-090, MS14-058, MS14-064, MS16-039, MS17-010, MS09-025). *Ces correctifs couvrent les CVE-2014-1776, CVE-2010-0249, CVE-2011-3402, CVE-2012-1889 et CVE-2012-4792, qui sont connues comme exploitées dans le monde.*
 
 *Priorité court terme*
@@ -134,7 +158,11 @@ Le serveur web expose plusieurs services Internet et présente des failles grave
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2016-5195. Bulletins de sécurité correspondants : USN-3104-1, USN-3104-2, USN-3105-1, USN-3105-2.
 - (court terme) Corriger les autres failles graves (CVSS 7 ou plus) : CVE-2016-8740, CVE-2016-5387, CVE-2016-6515, CVE-2016-4971. Bulletins de sécurité correspondants : USN-3012-1, USN-3038-1.
+- (court terme) Mettre à jour les applications exposées ou clientes (Apache 2.4.18, OpenSSH 7.2p2) vers une version corrigée.
 - (immédiate) Fermer l'accès depuis Internet à FTP (21), SSH (22), ou le limiter à un VPN ou à une liste d'adresses autorisées.
+- (court terme) Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les comptes cicweb, root et renforcer la politique de mots de passe.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN serveur dédié (DMZ ou zone d'administration) avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
@@ -161,6 +189,10 @@ Le poste de travail sous Windows 7 SP1 possède plusieurs failles critiques d�
 **Constats établis par les règles**
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2014-1776, CVE-2015-1635, CVE-2017-8543, CVE-2011-3402, CVE-2012-1889. Bulletins de sécurité correspondants : MS11-087, MS12-034, MS12-039, MS12-043, MS14-021, MS15-034, MSRC CVE-2017-8543.
+- (court terme) Mettre à jour les applications exposées ou clientes (Firefox 54.0, Java 8 mise à jour 121) vers une version corrigée.
+- (court terme) Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les comptes cic1 et renforcer la politique de mots de passe.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
@@ -187,6 +219,10 @@ Poste de travail Windows 8.1 avec plusieurs vulnérabilités déjà exploitées 
 **Constats établis par les règles**
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2014-1776, CVE-2015-0311, CVE-2015-0313, CVE-2015-1635, CVE-2017-8543. Bulletins de sécurité correspondants : MS14-021, MS15-034, MSRC CVE-2017-8543.
+- (court terme) Mettre à jour les applications exposées ou clientes (Firefox 54.0, Java 8 mise à jour 121) vers une version corrigée.
+- (court terme) Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les comptes cic3 et renforcer la politique de mots de passe.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
@@ -214,6 +250,10 @@ Le poste de travail Windows 10 possède plusieurs vulnérabilités critiques d
 **Constats établis par les règles**
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2017-8543, CVE-2015-2502, CVE-2016-7200, CVE-2016-7201, CVE-2016-7256. Bulletins de sécurité correspondants : MS15-093, MS16-129, MS16-132, MSRC CVE-2017-8543.
+- (court terme) Mettre à jour les applications exposées ou clientes (Firefox 54.0) vers une version corrigée.
+- (court terme) Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les comptes cic5 et renforcer la politique de mots de passe.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
@@ -241,6 +281,10 @@ Poste de travail Windows 10 avec Firefox 54, contenant plusieurs vulnérabilité
 **Constats établis par les règles**
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2017-8543, CVE-2015-2502, CVE-2016-7200, CVE-2016-7201, CVE-2016-7256. Bulletins de sécurité correspondants : MS15-093, MS16-129, MS16-132, MSRC CVE-2017-8543.
+- (court terme) Mettre à jour les applications exposées ou clientes (Firefox 54.0) vers une version corrigée.
+- (court terme) Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les comptes cic4 et renforcer la politique de mots de passe.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
@@ -268,6 +312,9 @@ La machine exécute Ubuntu 12.04 et Firefox 31.0 ; plusieurs failles critiques d
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2014-6271, CVE-2014-7169, CVE-2015-4495, CVE-2014-0160, CVE-2014-3153. Bulletins de sécurité correspondants : USN-2165-1, USN-2237-1, USN-2240-1, USN-2362-1, USN-2363-1, USN-2363-2, USN-2707-1.
 - (court terme) Remplacer Ubuntu 12.04 par une version maintenue.
+- (court terme) Mettre à jour les applications exposées ou clientes (Firefox 31.0) vers une version corrigée.
+- (court terme) Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
@@ -294,6 +341,10 @@ Le poste de travail sous Ubuntu 14.04 et Firefox 31.0 présente plusieurs fa
 **Constats établis par les règles**
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2014-6271, CVE-2014-7169, CVE-2015-4495, CVE-2014-3153, CVE-2016-5195. Bulletins de sécurité correspondants : USN-2237-1, USN-2240-1, USN-2362-1, USN-2363-1, USN-2363-2, USN-2707-1, USN-3104-1, USN-3104-2, USN-3105-1, USN-3105-2.
+- (court terme) Mettre à jour les applications exposées ou clientes (Firefox 31.0) vers une version corrigée.
+- (court terme) Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les comptes cic8 et renforcer la politique de mots de passe.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
@@ -321,6 +372,10 @@ Poste de travail sous Ubuntu 14.04 et Firefox 31.0, contenant plusieurs vulnéra
 **Constats établis par les règles**
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2014-6271, CVE-2014-7169, CVE-2015-4495, CVE-2014-3153, CVE-2016-5195. Bulletins de sécurité correspondants : USN-2237-1, USN-2240-1, USN-2362-1, USN-2363-1, USN-2363-2, USN-2707-1, USN-3104-1, USN-3104-2, USN-3105-1, USN-3105-2.
+- (court terme) Mettre à jour les applications exposées ou clientes (Firefox 31.0) vers une version corrigée.
+- (court terme) Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les comptes cic9 et renforcer la politique de mots de passe.
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.
 
 **Plan d'action détaillé**
 
@@ -348,6 +403,9 @@ Le poste de travail sous Ubuntu 16.04 présente plusieurs failles critiques, don
 
 - (immédiate) Appliquer les mises à jour de sécurité qui corrigent les failles déjà exploitées par des attaquants : CVE-2016-5195. Bulletins de sécurité correspondants : USN-3104-1, USN-3104-2, USN-3105-1, USN-3105-2.
 - (court terme) Corriger les autres failles graves (CVSS 7 ou plus) : CVE-2016-4971, CVE-2016-7117, CVE-2016-9841, CVE-2016-9843. Bulletins de sécurité correspondants : USN-3012-1, USN-4246-1, USN-4292-1.
+- (court terme) Mettre à jour les applications exposées ou clientes (Firefox 54.0) vers une version corrigée.
+- (court terme) Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.
+- (moyen terme) Activer l'authentification multifacteur (MFA) pour les comptes cic6, root et renforcer la politique de mots de passe.
 
 **Plan d'action détaillé**
 
@@ -378,6 +436,13 @@ Niveau de risque Faible (score 13.7). Pire faille : CVE-2014-6271 (Mac OS X 10.5
 
 - Corriger les autres failles graves (CVSS 7 ou plus) : CVE-2010-1119. Bulletins de sécurité correspondants : Apple HT4196, Apple HT4220, Apple HT4225. *Failles graves, sans exploitation prouvée à ce jour.*
 - Remplacer Mac OS X 10.5.8 par une version maintenue. *Plus aucun correctif de sécurité depuis le 2011-06 : les failles découvertes après cette date ne seront jamais corrigées.*
+- Mettre à jour les applications exposées ou clientes (Safari 5.0.6) vers une version corrigée. *Les versions observées présentent des vulnérabilités connues.*
+- Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés. *Réduit la surface d'attaque exploitable depuis le réseau interne.*
+
+*Priorité moyen terme*
+
+- Activer l'authentification multifacteur (MFA) pour les comptes cic1 et renforcer la politique de mots de passe. *Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.*
+- Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones. *Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.*
 
 *Plan rédigé par : règles.*
 
@@ -392,6 +457,12 @@ Niveau de risque Faible (score 11.3). Pire faille : CVE-2016-4971 (Ubuntu 16.04)
 *Priorité court terme*
 
 - Corriger les autres failles graves (CVSS 7 ou plus) : CVE-2016-4971, CVE-2016-7117, CVE-2016-9841, CVE-2016-9843. Bulletins de sécurité correspondants : USN-3012-1, USN-4246-1, USN-4292-1. *Failles graves, sans exploitation prouvée à ce jour.*
+- Mettre à jour les applications exposées ou clientes (Firefox 54.0) vers une version corrigée. *Les versions observées présentent des vulnérabilités connues.*
+- Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés. *Réduit la surface d'attaque exploitable depuis le réseau interne.*
+
+*Priorité moyen terme*
+
+- Activer l'authentification multifacteur (MFA) pour les comptes cic7, root et renforcer la politique de mots de passe. *Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.*
 
 *Plan rédigé par : règles.*
 
@@ -401,6 +472,7 @@ Le dispositif réseau ne possède aucun logiciel identifié, ce qui empêche d'�
 
 **Constats établis par les règles**
 
+- (moyen terme) Segmenter le réseau en plaçant cet actif dans un VLAN serveur dédié (DMZ ou zone d'administration) avec filtrage inter-zones.
 - (court terme) Compléter l'inventaire : système, logiciels et versions installés.
 
 **Plan d'action détaillé**

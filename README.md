@@ -13,7 +13,7 @@ Dossier `resultats_finaux/` (journaux `lancement_final.txt` et `lancement_agent5
 
 - 14 machines internes découvertes sur 14, 13 bien classées
 - 12 balayages de ports détectés, venant de 192.168.10.8 (poste infecté) et 172.16.0.1
-- Zeek : 12 comptes utilisateurs, Nmap dans le trafic de 192.168.10.8, un Mac OS X 10.5.8
+- Zeek : 12 comptes utilisateurs, Nmap dans le trafic de 192.168.10.8, confirmation automatique des versions d'OS
 - Serveur web 192.168.10.50 (seule machine attaquée selon les étiquettes) classé 3e sur 14
 - 192.168.10.8 repérée comme compromise, aucune fausse alerte
 - Premier correctif à déployer : MS17-010 (EternalBlue), sur les 6 machines Windows
@@ -34,9 +34,12 @@ projet2/
 │   ├── risque.py              agent 4 : score de risque (CVSS, KEV, EPSS, accessibilité)
 │   └── remediation.py         agent 5 : constats par règles, plan par LLM, rapport.md
 ├── outils/
-│   ├── evaluer.py             compare le classement à la vérité terrain
+│   ├── evaluer.py             compare le classement et les rôles à la vérité terrain
 │   ├── voir_actif.py          affiche la fiche complète d'une machine
-│   └── creer_exemple.py       crée de petites données de test
+│   ├── creer_exemple.py       crée de petites données de test (conn, software, dns, kerberos, ntlm)
+│   └── actualiser_resultats.py met à jour un dossier de résultats existant
+├── tests/
+│   └── test_agents.py         tests unitaires des 5 agents (pytest)
 ├── data/
 │   ├── inventaire_declare.json  inventaire "officiel" (systèmes et logiciels déclarés)
 │   ├── csv/                   CSV GeneratedLabelledFlows (non versionnés)
@@ -51,11 +54,11 @@ Chaque agent lit le fichier du précédent et écrit le sien dans `output/`.
 
 | Agent | Lit | Écrit | Technique |
 | --- | --- | --- | --- |
-| 1. Découverte | CSV, journaux Zeek | `inventaire.json`, `dependances.graphml`, `dependances.csv`, `balayages.json`, `comptes.json`, `verite_terrain.json` | pandas, networkx |
+| 1. Découverte | CSV, journaux Zeek | `inventaire.json`, `dependances.graphml`, `dependances.csv`, `relations.json`, `balayages.json`, `comptes.json`, `verite_terrain.json` | pandas, networkx |
 | 2. Classification | `inventaire.json` | `actifs_classes.json` | règles + LLM |
-| 3. Vulnérabilités | `actifs_classes.json`, `data/inventaire_declare.json` | `vulnerabilites.json`, `ecarts_inventaire.json` | API NVD, CISA KEV |
-| 4. Risque | `vulnerabilites.json` | `risques.json` | formule, EPSS |
-| 5. Remédiation | `risques.json` | `remediation.json`, `rapport.md` | règles + LLM |
+| 3. Vulnérabilités | `actifs_classes.json`, `data/inventaire_declare.json` | `vulnerabilites.json`, `base_connaissances_cve.json`, `ecarts_inventaire.json` | API NVD, CISA KEV |
+| 4. Risque | `vulnerabilites.json` | `risques.json`, `base_connaissances_cve.json` | formule, EPSS |
+| 5. Remédiation | `risques.json`, `base_connaissances_cve.json` | `remediation.json`, `rapport.md` | règles + LLM |
 
 ## Installation
 
@@ -135,9 +138,10 @@ fait tourner la chaîne sur de petites données de test.
   EPSS, accessibilité 1 (Internet), 0,7 (réseau interne) ou 0,4 (local) ;
   `risque = 100 × criticité/5 × pire menace`. Critique ≥ 50, Élevé ≥ 30, Moyen ≥ 15.
   Une machine qui balaie le réseau ou transporte des outils d'attaque est Critique d'office.
-- **LLM** : chaque CVE et chaque bulletin cité est vérifié ; les constats des règles restent
-  affichés ; si Groq refuse (quota gratuit), l'agent attend le délai indiqué puis garde le plan
-  des règles si le quota du jour est épuisé.
+- **LLM** : chaque CVE et chaque bulletin cité (dans le résumé, les actions et les justifications) est
+  vérifié ; les extrapolations non prouvées sont nettoyées ; les constats des règles (correctifs,
+  mises à jour, durcissement, MFA, segmentation) restent toujours affichés ; si Groq refuse (quota
+  gratuit), l'agent attend le délai indiqué puis garde le plan des règles si le quota du jour est épuisé.
 
 ## Vérité terrain
 

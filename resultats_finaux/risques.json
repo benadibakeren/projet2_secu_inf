@@ -17,7 +17,7 @@
       {
         "nom": "Windows Server 2016",
         "cpe": "cpe:2.3:o:microsoft:windows_server_2016",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       }
     ],
@@ -497,7 +497,7 @@
       {
         "nom": "Windows Vista SP2",
         "cpe": "cpe:2.3:o:microsoft:windows_vista:-:sp2",
-        "source": "topologie publiée (SP2 : hypothèse)",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -1679,7 +1679,7 @@
       {
         "nom": "Ubuntu 16.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:16.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": true
       },
       {
@@ -1797,7 +1797,7 @@
           "rancongiciel": false,
           "epss": 0.5572,
           "acces": "exploitable depuis Internet",
-          "menace": 0.4514,
+          "menace": 0.4513,
           "produits": [
             "apache http_server",
             "hp system_management_homepage",
@@ -1879,11 +1879,6 @@
               "id": null,
               "editeur": "",
               "url": "http://lists.gnu.org/archive/html/info-gnu/2016-06/msg00004.html"
-            },
-            {
-              "id": null,
-              "editeur": "Red Hat",
-              "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1343666"
             }
           ],
           "description": "GNU wget before 1.18 allows remote servers to write to arbitrary files by redirecting a request from HTTP to a crafted FTP resource."
@@ -1903,7 +1898,7 @@
       {
         "nom": "Windows 7 SP1",
         "cpe": "cpe:2.3:o:microsoft:windows_7:-:sp1",
-        "source": "topologie publiée (SP1 : hypothèse)",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -3086,7 +3081,7 @@
       {
         "nom": "Windows 8.1",
         "cpe": "cpe:2.3:o:microsoft:windows_8.1",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -4109,7 +4104,7 @@
       {
         "nom": "Windows 10",
         "cpe": "cpe:2.3:o:microsoft:windows_10",
-        "source": "topologie publiée (version exacte inconnue : toutes les versions de Windows 10 sorties avant la capture)",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -4776,7 +4771,7 @@
       {
         "nom": "Windows 10",
         "cpe": "cpe:2.3:o:microsoft:windows_10",
-        "source": "topologie publiée (version exacte inconnue : toutes les versions de Windows 10 sorties avant la capture)",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -5443,7 +5438,7 @@
       {
         "nom": "Ubuntu 12.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:12.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -5485,11 +5480,6 @@
             "id": null,
             "editeur": "",
             "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-          },
-          {
-            "id": null,
-            "editeur": "Red Hat",
-            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
           }
         ]
       },
@@ -5691,11 +5681,6 @@
               "id": null,
               "editeur": "",
               "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-            },
-            {
-              "id": null,
-              "editeur": "Red Hat",
-              "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
             }
           ],
           "description": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgi"
@@ -5864,7 +5849,7 @@
       {
         "nom": "Ubuntu 14.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:14.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -5907,11 +5892,6 @@
             "id": null,
             "editeur": "",
             "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-          },
-          {
-            "id": null,
-            "editeur": "Red Hat",
-            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
           }
         ]
       },
@@ -6086,11 +6066,6 @@
               "id": null,
               "editeur": "",
               "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-            },
-            {
-              "id": null,
-              "editeur": "Red Hat",
-              "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
             }
           ],
           "description": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgi"
@@ -6259,7 +6234,7 @@
       {
         "nom": "Ubuntu 14.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:14.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -6302,11 +6277,6 @@
             "id": null,
             "editeur": "",
             "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-          },
-          {
-            "id": null,
-            "editeur": "Red Hat",
-            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
           }
         ]
       },
@@ -6481,11 +6451,6 @@
               "id": null,
               "editeur": "",
               "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-            },
-            {
-              "id": null,
-              "editeur": "Red Hat",
-              "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
             }
           ],
           "description": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgi"
@@ -6654,7 +6619,7 @@
       {
         "nom": "Ubuntu 16.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:16.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -6745,11 +6710,6 @@
               "id": null,
               "editeur": "",
               "url": "http://lists.gnu.org/archive/html/info-gnu/2016-06/msg00004.html"
-            },
-            {
-              "id": null,
-              "editeur": "Red Hat",
-              "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1343666"
             }
           ],
           "description": "GNU wget before 1.18 allows remote servers to write to arbitrary files by redirecting a request from HTTP to a crafted FTP resource."
@@ -7225,7 +7185,7 @@
       {
         "nom": "Ubuntu 16.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:16.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "expose_internet": false
       },
       {
@@ -7316,11 +7276,6 @@
               "id": null,
               "editeur": "",
               "url": "http://lists.gnu.org/archive/html/info-gnu/2016-06/msg00004.html"
-            },
-            {
-              "id": null,
-              "editeur": "Red Hat",
-              "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1343666"
             }
           ],
           "description": "GNU wget before 1.18 allows remote servers to write to arbitrary files by redirecting a request from HTTP to a crafted FTP resource."

@@ -270,6 +270,14 @@ def bulletins_securite(cve: dict, editeur_os: str = "", maximum: int = 4) -> lis
         # Les bulletins Apple s'écrivent "Apple HT6495", les autres "USN-3104-1" : séparateur différent
         autres = tuple(p + (" " if p == "Apple" else "-") for p in PREFIXE_BULLETINS.values() if p != attendu)
         trouves = [b for b in trouves if not (b["id"] or "").startswith(autres)]
+    # Certains liens d'éditeurs (ex. lists.apple.com) n'ont pas d'identifiant HT/USN :
+    # on écarte aussi les domaines appartenant clairement à un autre système d'exploitation.
+    if editeur_os in config.DOMAINES_EDITEURS_SYSTEME:
+        domaines_autres = tuple(
+            dom for ed, doms in config.DOMAINES_EDITEURS_SYSTEME.items()
+            if ed != editeur_os for dom in doms
+        )
+        trouves = [b for b in trouves if not any(d in b["url"].lower() for d in domaines_autres)]
     # Bulletins connus que la NVD ne cite pas (voir config.BULLETINS_COMPLEMENTAIRES)
     for bid, info in config.BULLETINS_COMPLEMENTAIRES.items():
         if cve.get("id") in info["cves"] and bid not in vus:
@@ -355,6 +363,47 @@ def logiciels_zeek(actif: dict) -> list[dict]:
             v = ".".join(mac.groups())
             ajouter(f"Mac OS X {v}", f"cpe:2.3:o:apple:mac_os_x:{v}", [],
                     "vu dans le trafic (Zeek, en-tête du navigateur)")
+
+        # Systèmes Windows repérés dans les en-têtes HTTP / agents système (Windows NT, CryptoAPI, Update-Agent)
+        win = re.search(r"(?:Windows NT |Microsoft-CryptoAPI/|Windows-Update-Agent/)(6\.[0123]|10\.0)\b", brut)
+        if win:
+            nt = win.group(1)
+            role = actif.get("classification", {}).get("role", "")
+            if nt == "6.0":
+                ajouter("Windows Vista", "cpe:2.3:o:microsoft:windows_vista", [],
+                        "vu dans le trafic (Zeek, en-tête HTTP)")
+            elif nt == "6.1":
+                ajouter("Windows 7", "cpe:2.3:o:microsoft:windows_7", [],
+                        "vu dans le trafic (Zeek, en-tête HTTP)")
+            elif nt == "6.2":
+                ajouter("Windows 8", "cpe:2.3:o:microsoft:windows_8", [],
+                        "vu dans le trafic (Zeek, en-tête HTTP)")
+            elif nt == "6.3":
+                ajouter("Windows 8.1", "cpe:2.3:o:microsoft:windows_8.1", [],
+                        "vu dans le trafic (Zeek, en-tête HTTP)")
+            elif nt == "10.0":
+                if role.startswith(("Contrôleur", "Serveur")):
+                    ajouter("Windows Server 2016", "cpe:2.3:o:microsoft:windows_server_2016", [],
+                            "vu dans le trafic (Zeek, agent système)")
+                else:
+                    ajouter("Windows 10", "cpe:2.3:o:microsoft:windows_10", [],
+                            "vu dans le trafic (Zeek, en-tête HTTP)",
+                            ["cpe:2.3:o:microsoft:windows_10_1507", "cpe:2.3:o:microsoft:windows_10_1511",
+                             "cpe:2.3:o:microsoft:windows_10_1607", "cpe:2.3:o:microsoft:windows_10_1703"])
+
+        # Systèmes Ubuntu repérés par la version du client de mises à jour APT dans Zeek
+        apt = re.search(r"Debian APT-HTTP/[\d.]+ \(([^)]+)\)", brut)
+        if apt:
+            ver_apt = apt.group(1)
+            if ver_apt.startswith("0.8.16") or "ubuntu10" in ver_apt:
+                ajouter("Ubuntu 12.04", "cpe:2.3:o:canonical:ubuntu_linux:12.04", [],
+                        "vu dans le trafic (Zeek, client APT)")
+            elif ver_apt.startswith("1.0.1ubuntu"):
+                ajouter("Ubuntu 14.04", "cpe:2.3:o:canonical:ubuntu_linux:14.04", [],
+                        "vu dans le trafic (Zeek, client APT)")
+            elif ver_apt.startswith("1.2."):
+                ajouter("Ubuntu 16.04", "cpe:2.3:o:canonical:ubuntu_linux:16.04", [],
+                        "vu dans le trafic (Zeek, client APT)")
     return resultat
 
 
@@ -368,7 +417,7 @@ def logiciels_de(actif: dict, declare: dict) -> list[dict]:
     Logiciels déclarés + logiciels vus dans le trafic par Zeek.
 
     Le trafic est plus fiable qu'une hypothèse :
-      - même produit, même version : l'hypothèse est confirmée par le trafic
+      - même produit, même version (ou même OS avec Service Pack déclaré) : confirmé par le trafic
       - même produit, autre version : la version vue par Zeek remplace la déclarée
       - produit nouveau : il est ajouté
     """
@@ -377,10 +426,10 @@ def logiciels_de(actif: dict, declare: dict) -> list[dict]:
         meme = next((l for l in declares if _produit(l["cpe"]) == _produit(z["cpe"])), None)
         if meme is None:
             declares.append(z)
-        elif meme["cpe"] == z["cpe"]:
+        elif meme["cpe"] == z["cpe"] or (z["cpe"].startswith("cpe:2.3:o:") and meme["cpe"].startswith(z["cpe"])):
             meme["source"] = "inventaire déclaré, confirmé par le trafic (Zeek)"
         else:
-            meme.update({"nom": z["nom"], "cpe": z["cpe"], "cpe_variantes": [],
+            meme.update({"nom": z["nom"], "cpe": z["cpe"], "cpe_variantes": z.get("cpe_variantes", []),
                          "source": f"vu dans le trafic (Zeek), remplace la version déclarée ({meme['nom']})"})
     return declares
 
@@ -501,6 +550,70 @@ def comparer_inventaires(actifs: list[dict], declare: dict) -> dict:
     }
 
 
+def construire_base_connaissances(actifs: list[dict], epss: dict | None = None) -> list[dict]:
+    """
+    Construit la base de connaissances consolidée des vulnérabilités détectées sur le parc.
+
+    Chaque CVE n'apparaît qu'une seule fois, avec son score CVSS, sa présence dans CISA KEV,
+    sa probabilité EPSS (si disponible), ses bulletins éditeurs et toutes les machines touchées.
+    """
+    catalogue: dict[str, dict] = {}
+    for a in actifs:
+        ip = a["ip"]
+        for l in a.get("logiciels_analyses", []):
+            # cves_prioritaires contient les détails complets ; cves_kev complète toutes les KEV
+            for c in list(l.get("cves_prioritaires", [])) + list(l.get("cves_kev", [])):
+                cid = c["id"]
+                entree = catalogue.setdefault(cid, {
+                    "id": cid,
+                    "publiee_le": c.get("publiee_le", ""),
+                    "score": c.get("score"),
+                    "gravite": c.get("gravite") or ("CRITICAL" if (c.get("score") or 0) >= 9 else ""),
+                    "vecteur": c.get("vecteur", ""),
+                    "dans_kev": bool(c.get("dans_kev", True)),
+                    "rancongiciel": bool(c.get("rancongiciel", False)),
+                    "epss": round(epss[cid], 4) if epss and cid in epss else None,
+                    "description": c.get("description", ""),
+                    "bulletins": {},
+                    "logiciels_touches": set(),
+                    "actifs_touches": set(),
+                })
+                if not entree["publiee_le"] and c.get("publiee_le"):
+                    entree["publiee_le"] = c["publiee_le"]
+                if not entree["vecteur"] and c.get("vecteur"):
+                    entree["vecteur"] = c["vecteur"]
+                if not entree["description"] and c.get("description"):
+                    entree["description"] = c["description"]
+                entree["rancongiciel"] |= bool(c.get("rancongiciel", False))
+                entree["logiciels_touches"].add(l["nom"])
+                entree["actifs_touches"].add(ip)
+                for b in c.get("bulletins", []):
+                    cle_b = b.get("id") or b.get("url", "")
+                    if cle_b and cle_b not in entree["bulletins"]:
+                        entree["bulletins"][cle_b] = b
+
+    sortie = []
+    for e in catalogue.values():
+        actifs_tries = sorted(e["actifs_touches"])
+        sortie.append({
+            "id": e["id"],
+            "publiee_le": e["publiee_le"],
+            "score": e["score"],
+            "gravite": e["gravite"],
+            "vecteur": e["vecteur"],
+            "dans_kev": e["dans_kev"],
+            "rancongiciel": e["rancongiciel"],
+            "epss": e["epss"],
+            "nb_actifs_touches": len(actifs_tries),
+            "actifs_touches": actifs_tries,
+            "logiciels_touches": sorted(e["logiciels_touches"]),
+            "bulletins": list(e["bulletins"].values())[:6],
+            "description": e["description"],
+        })
+    sortie.sort(key=lambda c: (not c["dans_kev"], -c["nb_actifs_touches"], -(c["score"] or 0), c["id"]))
+    return sortie
+
+
 # ---------------------------------------------------------------------------
 # Point d'entrée
 # ---------------------------------------------------------------------------
@@ -526,10 +639,13 @@ def executer(dossier_sortie: Path = config.DOSSIER_SORTIE) -> list[dict]:
                                   -a["resume_vulnerabilites"]["cvss_max"]))
 
     ecarts = comparer_inventaires(resultats, declare)
+    base_cve = construire_base_connaissances(resultats)
     with open(dossier_sortie / "vulnerabilites.json", "w", encoding="utf-8") as f:
         json.dump(resultats, f, indent=2, ensure_ascii=False)
     with open(dossier_sortie / "ecarts_inventaire.json", "w", encoding="utf-8") as f:
         json.dump(ecarts, f, indent=2, ensure_ascii=False)
+    with open(dossier_sortie / "base_connaissances_cve.json", "w", encoding="utf-8") as f:
+        json.dump(base_cve, f, indent=2, ensure_ascii=False)
 
     filtre = f" (publiées avant le {config.DATE_CAPTURE})" if config.SEULEMENT_CVE_CONNUES_A_LA_CAPTURE else ""
     print(f"\n[Agent 3] Résumé{filtre} :")

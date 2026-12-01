@@ -36,6 +36,7 @@ import requests
 
 import config
 from agents.decouverte import est_interne
+from agents.vulnerabilites import construire_base_connaissances
 
 
 # ---------------------------------------------------------------------------
@@ -206,6 +207,11 @@ def executer(dossier_sortie: Path = config.DOSSIER_SORTIE) -> list[dict]:
 
     with open(dossier_sortie / "risques.json", "w", encoding="utf-8") as f:
         json.dump(resultats, f, indent=2, ensure_ascii=False)
+
+    # Met à jour la base de connaissances CVE avec les probabilités EPSS récupérées
+    base_cve = construire_base_connaissances(actifs, epss)
+    with open(dossier_sortie / "base_connaissances_cve.json", "w", encoding="utf-8") as f:
+        json.dump(base_cve, f, indent=2, ensure_ascii=False)
 
     print(f"\n  {'Rang':<5}{'IP':<16}{'Rôle':<38}{'Crit.':>5}{'Score':>7}  Niveau")
     for rang, r in enumerate(resultats, 1):

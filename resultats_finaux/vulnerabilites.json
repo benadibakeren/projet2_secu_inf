@@ -94,7 +94,7 @@
       {
         "nom": "Windows 7 SP1",
         "cpe": "cpe:2.3:o:microsoft:windows_7:-:sp1",
-        "source": "topologie publiée (SP1 : hypothèse)",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 531,
@@ -1613,7 +1613,7 @@
       {
         "nom": "Windows Vista SP2",
         "cpe": "cpe:2.3:o:microsoft:windows_vista:-:sp2",
-        "source": "topologie publiée (SP2 : hypothèse)",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 400,
@@ -3064,7 +3064,7 @@
       {
         "nom": "Windows 8.1",
         "cpe": "cpe:2.3:o:microsoft:windows_8.1",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 521,
@@ -4435,7 +4435,7 @@
       {
         "nom": "Windows 10",
         "cpe": "cpe:2.3:o:microsoft:windows_10",
-        "source": "topologie publiée (version exacte inconnue : toutes les versions de Windows 10 sorties avant la capture)",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 447,
@@ -5373,7 +5373,7 @@
       {
         "nom": "Windows 10",
         "cpe": "cpe:2.3:o:microsoft:windows_10",
-        "source": "topologie publiée (version exacte inconnue : toutes les versions de Windows 10 sorties avant la capture)",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 447,
@@ -6310,7 +6310,7 @@
       {
         "nom": "Windows Server 2016",
         "cpe": "cpe:2.3:o:microsoft:windows_server_2016",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 239,
@@ -7013,7 +7013,7 @@
       {
         "nom": "Ubuntu 12.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:12.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 230,
@@ -7054,11 +7054,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
               }
             ],
             "description": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgi"
@@ -7428,11 +7423,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
               }
             ]
           },
@@ -8021,7 +8011,7 @@
       {
         "nom": "Ubuntu 14.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:14.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 178,
@@ -8062,11 +8052,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
               }
             ],
             "description": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgi"
@@ -8427,11 +8412,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
               }
             ]
           },
@@ -8993,7 +8973,7 @@
       {
         "nom": "Ubuntu 14.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:14.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 178,
@@ -9034,11 +9014,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
               }
             ],
             "description": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgi"
@@ -9399,11 +9374,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
               }
             ]
           },
@@ -10867,7 +10837,7 @@
       {
         "nom": "Ubuntu 16.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:16.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": true,
         "nb_cve": 67,
@@ -11066,11 +11036,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://lists.gnu.org/archive/html/info-gnu/2016-06/msg00004.html"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1343666"
               }
             ],
             "description": "GNU wget before 1.18 allows remote servers to write to arbitrary files by redirecting a request from HTTP to a crafted FTP resource."
@@ -11169,11 +11134,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://www.openwall.com/lists/oss-security/2016/12/05/21"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1402348"
               }
             ],
             "description": "The inflateMark function in inflate.c in zlib 1.2.8 might allow context-dependent attackers to have unspecified impact via vectors involving left shifts of negative integers."
@@ -11200,21 +11160,6 @@
                 "id": "USN-2994-1",
                 "editeur": "Ubuntu",
                 "url": "http://www.ubuntu.com/usn/USN-2994-1"
-              },
-              {
-                "id": null,
-                "editeur": "",
-                "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00000.html"
-              },
-              {
-                "id": null,
-                "editeur": "",
-                "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00001.html"
-              },
-              {
-                "id": null,
-                "editeur": "",
-                "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00002.html"
               }
             ],
             "description": "The xmlNextChar function in libxml2 before 2.9.4 allows remote attackers to cause a denial of service (heap-based buffer over-read) via a crafted XML document."
@@ -11779,7 +11724,7 @@
       {
         "nom": "Ubuntu 16.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:16.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 67,
@@ -11978,11 +11923,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://lists.gnu.org/archive/html/info-gnu/2016-06/msg00004.html"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1343666"
               }
             ],
             "description": "GNU wget before 1.18 allows remote servers to write to arbitrary files by redirecting a request from HTTP to a crafted FTP resource."
@@ -12081,11 +12021,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://www.openwall.com/lists/oss-security/2016/12/05/21"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1402348"
               }
             ],
             "description": "The inflateMark function in inflate.c in zlib 1.2.8 might allow context-dependent attackers to have unspecified impact via vectors involving left shifts of negative integers."
@@ -12112,21 +12047,6 @@
                 "id": "USN-2994-1",
                 "editeur": "Ubuntu",
                 "url": "http://www.ubuntu.com/usn/USN-2994-1"
-              },
-              {
-                "id": null,
-                "editeur": "",
-                "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00000.html"
-              },
-              {
-                "id": null,
-                "editeur": "",
-                "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00001.html"
-              },
-              {
-                "id": null,
-                "editeur": "",
-                "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00002.html"
               }
             ],
             "description": "The xmlNextChar function in libxml2 before 2.9.4 allows remote attackers to cause a denial of service (heap-based buffer over-read) via a crafted XML document."
@@ -12277,7 +12197,7 @@
       {
         "nom": "Ubuntu 16.04",
         "cpe": "cpe:2.3:o:canonical:ubuntu_linux:16.04",
-        "source": "topologie publiée",
+        "source": "inventaire déclaré, confirmé par le trafic (Zeek)",
         "ports": [],
         "expose_internet": false,
         "nb_cve": 67,
@@ -12476,11 +12396,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://lists.gnu.org/archive/html/info-gnu/2016-06/msg00004.html"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1343666"
               }
             ],
             "description": "GNU wget before 1.18 allows remote servers to write to arbitrary files by redirecting a request from HTTP to a crafted FTP resource."
@@ -12579,11 +12494,6 @@
                 "id": null,
                 "editeur": "",
                 "url": "http://www.openwall.com/lists/oss-security/2016/12/05/21"
-              },
-              {
-                "id": null,
-                "editeur": "Red Hat",
-                "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1402348"
               }
             ],
             "description": "The inflateMark function in inflate.c in zlib 1.2.8 might allow context-dependent attackers to have unspecified impact via vectors involving left shifts of negative integers."
@@ -12610,21 +12520,6 @@
                 "id": "USN-2994-1",
                 "editeur": "Ubuntu",
                 "url": "http://www.ubuntu.com/usn/USN-2994-1"
-              },
-              {
-                "id": null,
-                "editeur": "",
-                "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00000.html"
-              },
-              {
-                "id": null,
-                "editeur": "",
-                "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00001.html"
-              },
-              {
-                "id": null,
-                "editeur": "",
-                "url": "http://lists.apple.com/archives/security-announce/2016/Mar/msg00002.html"
               }
             ],
             "description": "The xmlNextChar function in libxml2 before 2.9.4 allows remote attackers to cause a denial of service (heap-based buffer over-read) via a crafted XML document."

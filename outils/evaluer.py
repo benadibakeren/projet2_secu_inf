@@ -18,14 +18,14 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE))
-DOSSIER = RACINE / "output"
+DOSSIER = Path(sys.argv[1]) if len(sys.argv) > 1 else RACINE / "output"
 
 
 def main():
     risques = json.loads((DOSSIER / "risques.json").read_text(encoding="utf-8"))
     chemin = DOSSIER / "verite_terrain.json"
     if not chemin.exists():
-        print("Pas de vérité terrain (output/verite_terrain.json) : lancer l'agent 1 sur les CSV.")
+        print(f"Pas de vérité terrain ({chemin}) : lancer l'agent 1 sur les CSV.")
         return
     verite = json.loads(chemin.read_text(encoding="utf-8"))
     recues, emises = verite.get("recues", {}), verite.get("emises", {})

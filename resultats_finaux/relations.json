@@ -1,0 +1,992 @@
+[
+  {
+    "source": "utilisateur:cic2",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 59
+  },
+  {
+    "source": "utilisateur:cic2",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 59
+  },
+  {
+    "source": "utilisateur:cic1",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.25",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 26
+  },
+  {
+    "source": "utilisateur:cic1",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.9",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 26
+  },
+  {
+    "source": "utilisateur:cic1",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 26
+  },
+  {
+    "source": "utilisateur:guest",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "NTLM",
+    "poids": 20
+  },
+  {
+    "source": "utilisateur:guest",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.12",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "NTLM",
+    "poids": 20
+  },
+  {
+    "source": "utilisateur:guest",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.16",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "NTLM",
+    "poids": 20
+  },
+  {
+    "source": "utilisateur:guest",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.17",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "NTLM",
+    "poids": 20
+  },
+  {
+    "source": "utilisateur:guest",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.19",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "NTLM",
+    "poids": 20
+  },
+  {
+    "source": "utilisateur:guest",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.50",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "NTLM",
+    "poids": 20
+  },
+  {
+    "source": "utilisateur:cic3",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.5",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 10
+  },
+  {
+    "source": "utilisateur:cic3",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 10
+  },
+  {
+    "source": "utilisateur:cicweb",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 9
+  },
+  {
+    "source": "utilisateur:cicweb",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 9
+  },
+  {
+    "source": "utilisateur:cic8",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.19",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 9
+  },
+  {
+    "source": "utilisateur:cic8",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 9
+  },
+  {
+    "source": "utilisateur:cic9",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.17",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 9
+  },
+  {
+    "source": "utilisateur:cic9",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 9
+  },
+  {
+    "source": "utilisateur:cic6",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.12",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 9
+  },
+  {
+    "source": "utilisateur:cic6",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 9
+  },
+  {
+    "source": "utilisateur:cic4",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.15",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 8
+  },
+  {
+    "source": "utilisateur:cic4",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 8
+  },
+  {
+    "source": "utilisateur:cic7",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.16",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 8
+  },
+  {
+    "source": "utilisateur:cic7",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 8
+  },
+  {
+    "source": "utilisateur:cic5",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.14",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 4
+  },
+  {
+    "source": "utilisateur:cic5",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 4
+  },
+  {
+    "source": "utilisateur:root",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.12",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 3
+  },
+  {
+    "source": "utilisateur:root",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.16",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 3
+  },
+  {
+    "source": "utilisateur:root",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "ouvre_session_sur",
+    "detail": "Kerberos",
+    "poids": 3
+  },
+  {
+    "source": "utilisateur:root",
+    "type_source": "utilisateur",
+    "cible": "192.168.10.3",
+    "type_cible": "serveur",
+    "relation": "s_authentifie_aupres_de",
+    "detail": "Kerberos",
+    "poids": 3
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.3:53/udp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "DNS",
+    "poids": 121306
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.3:88/tcp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "Kerberos (Active Directory)",
+    "poids": 1015
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.3:135/tcp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "RPC Windows",
+    "poids": 282
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.3:389/tcp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "LDAP (Active Directory)",
+    "poids": 1147
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.3:445/tcp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "SMB (partage Windows)",
+    "poids": 450
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.3:3268/tcp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "port 3268",
+    "poids": 215
+  },
+  {
+    "source": "192.168.10.1",
+    "type_source": "machine",
+    "cible": "192.168.10.1:53/udp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "DNS",
+    "poids": 54494
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.50:21/tcp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "FTP",
+    "poids": 951
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.50:22/tcp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "SSH",
+    "poids": 1879
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.50:80/tcp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "Web (HTTP)",
+    "poids": 235
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.50:443/tcp",
+    "type_cible": "service",
+    "relation": "expose_service",
+    "detail": "Web (HTTPS)",
+    "poids": 13
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.12",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 3997
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.14",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 8166
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.15",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 8165
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.16",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 4025
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.17",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 4056
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.19",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 4036
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.25",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 6252
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 15063
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.5",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 12184
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 5225
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.51",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 3811
+  },
+  {
+    "source": "192.168.10.8",
+    "type_source": "machine",
+    "cible": "192.168.10.9",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 5969
+  },
+  {
+    "source": "192.168.10.12",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 9552
+  },
+  {
+    "source": "192.168.10.12",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 559
+  },
+  {
+    "source": "192.168.10.12",
+    "type_source": "machine",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 239
+  },
+  {
+    "source": "192.168.10.14",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 12905
+  },
+  {
+    "source": "192.168.10.14",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 581
+  },
+  {
+    "source": "192.168.10.15",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 17536
+  },
+  {
+    "source": "192.168.10.15",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 629
+  },
+  {
+    "source": "192.168.10.16",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 10629
+  },
+  {
+    "source": "192.168.10.16",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 596
+  },
+  {
+    "source": "192.168.10.16",
+    "type_source": "machine",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 211
+  },
+  {
+    "source": "192.168.10.17",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 12859
+  },
+  {
+    "source": "192.168.10.17",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 554
+  },
+  {
+    "source": "192.168.10.17",
+    "type_source": "machine",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 180
+  },
+  {
+    "source": "192.168.10.19",
+    "type_source": "machine",
+    "cible": "192.168.10.12",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 91
+  },
+  {
+    "source": "192.168.10.19",
+    "type_source": "machine",
+    "cible": "192.168.10.16",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 92
+  },
+  {
+    "source": "192.168.10.19",
+    "type_source": "machine",
+    "cible": "192.168.10.17",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 92
+  },
+  {
+    "source": "192.168.10.19",
+    "type_source": "machine",
+    "cible": "192.168.10.25",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 75
+  },
+  {
+    "source": "192.168.10.19",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 14800
+  },
+  {
+    "source": "192.168.10.19",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 609
+  },
+  {
+    "source": "192.168.10.19",
+    "type_source": "machine",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 199
+  },
+  {
+    "source": "192.168.10.25",
+    "type_source": "machine",
+    "cible": "192.168.10.19",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 512
+  },
+  {
+    "source": "192.168.10.25",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 1696
+  },
+  {
+    "source": "192.168.10.25",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 307
+  },
+  {
+    "source": "192.168.10.25",
+    "type_source": "machine",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 350
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.1",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 54496
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.12",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 13
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.14",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 13
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.15",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 16
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.16",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 4
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.17",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 9
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.19",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 48
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.5",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 30
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 4
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.51",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 2
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 38
+  },
+  {
+    "source": "192.168.10.3",
+    "type_source": "machine",
+    "cible": "192.168.10.9",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 26
+  },
+  {
+    "source": "192.168.10.5",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 13057
+  },
+  {
+    "source": "192.168.10.5",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 548
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.12",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 80
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.14",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 87
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.15",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 64
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.16",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 95
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.17",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 80
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.19",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 198
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.25",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 81
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 697
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.5",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 84
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.51",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 70
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 92
+  },
+  {
+    "source": "192.168.10.50",
+    "type_source": "machine",
+    "cible": "192.168.10.9",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 80
+  },
+  {
+    "source": "192.168.10.51",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 3837
+  },
+  {
+    "source": "192.168.10.51",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 554
+  },
+  {
+    "source": "192.168.10.51",
+    "type_source": "machine",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 217
+  },
+  {
+    "source": "192.168.10.9",
+    "type_source": "machine",
+    "cible": "192.168.10.3",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 12967
+  },
+  {
+    "source": "192.168.10.9",
+    "type_source": "machine",
+    "cible": "192.168.10.50",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 623
+  },
+  {
+    "source": "192.168.10.9",
+    "type_source": "machine",
+    "cible": "192.168.10.8",
+    "type_cible": "machine",
+    "relation": "communique_avec",
+    "detail": "flux réseau interne",
+    "poids": 385
+  }
+]

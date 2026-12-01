@@ -1,0 +1,4939 @@
+[
+  {
+    "id": "CVE-2016-7256",
+    "publiee_le": "2016-11-10",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.6459,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-132",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-132"
+      }
+    ],
+    "description": "atmfd.dll in the Windows font library in Microsoft Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8.1, Windows Server 2012 Gold and R2, Windows RT 8.1, Windows 10 Gold, 1511, and 1607, and Windows Server 2016 allows remote attackers to execute arbitrary code via a craf"
+  },
+  {
+    "id": "CVE-2017-0143",
+    "publiee_le": "2017-03-17",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": 0.9331,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS17-010",
+        "editeur": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010",
+        "source": "table locale"
+      },
+      {
+        "id": "MSRC CVE-2017-0143",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0143"
+      }
+    ],
+    "description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"W"
+  },
+  {
+    "id": "CVE-2017-0144",
+    "publiee_le": "2017-03-17",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": 0.9923,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS17-010",
+        "editeur": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010",
+        "source": "table locale"
+      },
+      {
+        "id": "MSRC CVE-2017-0144",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0144"
+      }
+    ],
+    "description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"W"
+  },
+  {
+    "id": "CVE-2017-0145",
+    "publiee_le": "2017-03-17",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": 0.8985,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS17-010",
+        "editeur": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010",
+        "source": "table locale"
+      },
+      {
+        "id": "MSRC CVE-2017-0145",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0145"
+      }
+    ],
+    "description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"W"
+  },
+  {
+    "id": "CVE-2017-0146",
+    "publiee_le": "2017-03-17",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": 0.8986,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS17-010",
+        "editeur": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010",
+        "source": "table locale"
+      },
+      {
+        "id": "MSRC CVE-2017-0146",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0146"
+      }
+    ],
+    "description": "The SMBv1 server in Microsoft Windows Vista SP2; Windows Server 2008 SP2 and R2 SP1; Windows 7 SP1; Windows 8.1; Windows Server 2012 Gold and R2; Windows RT 8.1; and Windows 10 Gold, 1511, and 1607; and Windows Server 2016 allows remote attackers to execute arbitrary code via crafted packets, aka \"W"
+  },
+  {
+    "id": "CVE-2017-0149",
+    "publiee_le": "2017-03-17",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.2849,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0149",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0149"
+      }
+    ],
+    "description": "Microsoft Internet Explorer 9 through 11 allow remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site, aka \"Internet Explorer Memory Corruption Vulnerability.\" This vulnerability is different from those described in CVE-2017-0018 and CVE-20"
+  },
+  {
+    "id": "CVE-2017-0148",
+    "publiee_le": "",
+    "score": 8.1,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS17-010",
+        "editeur": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010",
+        "source": "table locale"
+      },
+      {
+        "id": "MSRC CVE-2017-0148",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0148"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-7255",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-135",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-135"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-0001",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0001",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0001"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-0005",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0005",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0005"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "https://blogs.technet.microsoft.com/mmpc/2017/03/27/detecting-and-mitigating-elevation-of-privilege-exploit-for-cve-2017-0005/"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-0147",
+    "publiee_le": "",
+    "score": 7.5,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS17-010",
+        "editeur": "Microsoft",
+        "url": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010",
+        "source": "table locale"
+      },
+      {
+        "id": "MSRC CVE-2017-0147",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0147"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-5195",
+    "publiee_le": "2016-11-10",
+    "score": 7.0,
+    "gravite": "HIGH",
+    "vecteur": "LOCAL",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.8352,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.50",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 12.04",
+      "Ubuntu 14.04",
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-3104-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-3104-1"
+      },
+      {
+        "id": "USN-3104-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-3104-2"
+      },
+      {
+        "id": "USN-3105-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-3105-1"
+      },
+      {
+        "id": "USN-3105-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-3105-2"
+      }
+    ],
+    "description": "Race condition in mm/gup.c in the Linux kernel 2.x through 4.x before 4.8.3 allows local users to gain privileges by leveraging incorrect handling of a copy-on-write (COW) feature to write to a read-only memory mapping, as exploited in the wild in October 2016, aka \"Dirty COW.\""
+  },
+  {
+    "id": "CVE-2017-0022",
+    "publiee_le": "",
+    "score": 6.5,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0022",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0022"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-0059",
+    "publiee_le": "",
+    "score": 4.3,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 6,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0059",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0059"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-8543",
+    "publiee_le": "2017-06-15",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.7416,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-8543",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-8543"
+      }
+    ],
+    "description": "Microsoft Windows XP SP3, Windows XP x64 XP2, Windows Server 2003 SP2, Windows Vista, Windows 7 SP1, Windows Server 2008 SP2 and R2 SP1, Windows 8, Windows 8.1 and Windows RT 8.1, Windows Server 2012 and R2, Windows 10 Gold, 1511, 1607, and 1703, and Windows Server 2016 allow an attacker to take con"
+  },
+  {
+    "id": "CVE-2015-2502",
+    "publiee_le": "2015-08-19",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.51,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-093",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-093"
+      }
+    ],
+    "description": "Microsoft Internet Explorer 7 through 11 allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site, aka \"Memory Corruption Vulnerability,\" as exploited in the wild in August 2015."
+  },
+  {
+    "id": "CVE-2017-0210",
+    "publiee_le": "2017-04-12",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.2233,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0210",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0210"
+      }
+    ],
+    "description": "An elevation of privilege vulnerability exists when Internet Explorer does not properly enforce cross-domain policies, which could allow an attacker to access information from one domain and inject it into another domain, aka \"Internet Explorer Elevation of Privilege Vulnerability.\""
+  },
+  {
+    "id": "CVE-2017-0222",
+    "publiee_le": "",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0222",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0222"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-8464",
+    "publiee_le": "",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-8464",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-8464"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-2546",
+    "publiee_le": "",
+    "score": 8.2,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-097",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-097"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-0099",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-032",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-032"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-0165",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-039",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-039"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-0167",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-039",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-039"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-3309",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-098",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-098"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-3393",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-120",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-120"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-0263",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0263",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0263"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-8540",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-8540",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-8540"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-0189",
+    "publiee_le": "",
+    "score": 7.5,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-051",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-051"
+      },
+      {
+        "id": "MS16-053",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-053"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-0213",
+    "publiee_le": "",
+    "score": 7.3,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0213",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0213"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-1769",
+    "publiee_le": "",
+    "score": 6.6,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-085",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-085"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2015/08/11/defending-against-cve-2015-1769-a-logical-issue-exploited-via-a-malicious-usb-stick.aspx"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-3298",
+    "publiee_le": "",
+    "score": 6.5,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-118",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-118"
+      },
+      {
+        "id": "MS16-126",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-126"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-3351",
+    "publiee_le": "",
+    "score": 6.5,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-104",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-104"
+      },
+      {
+        "id": "MS16-105",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-105"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-0162",
+    "publiee_le": "",
+    "score": 4.3,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 5,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-037",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-037"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2014-6271",
+    "publiee_le": "2014-09-24",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 1.0,
+    "nb_actifs_touches": 4,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.25",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8",
+      "Ubuntu 12.04",
+      "Ubuntu 14.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2362-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2362-1"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://jvn.jp/en/jp/JVN55667175/index.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
+      },
+      {
+        "id": "Apple HT6495",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT6495"
+      },
+      {
+        "id": "Apple HT6535",
+        "editeur": "",
+        "url": "https://support.apple.com/kb/HT6535"
+      }
+    ],
+    "description": "GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgi"
+  },
+  {
+    "id": "CVE-2014-7169",
+    "publiee_le": "2014-09-25",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.9994,
+    "nb_actifs_touches": 4,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.25",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8",
+      "Ubuntu 12.04",
+      "Ubuntu 14.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2363-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2363-1"
+      },
+      {
+        "id": "USN-2363-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2363-2"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/topics/security/bashcve-2014-7169-2317675.html"
+      },
+      {
+        "id": "Apple HT6495",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT6495"
+      },
+      {
+        "id": "Apple HT6535",
+        "editeur": "",
+        "url": "https://support.apple.com/kb/HT6535"
+      }
+    ],
+    "description": "GNU Bash through 4.3 bash43-025 processes trailing strings after certain malformed function definitions in the values of environment variables, which allows remote attackers to write to files or possibly have unknown other impact via a crafted environment, as demonstrated by vectors involving the Fo"
+  },
+  {
+    "id": "CVE-2017-0037",
+    "publiee_le": "",
+    "score": 8.1,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 4,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3",
+      "192.168.10.5"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 8.1",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0037",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0037"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2014-1776",
+    "publiee_le": "2014-04-27",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.8268,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-021",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-021"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "https://technet.microsoft.com/library/security/2963983"
+      }
+    ],
+    "description": "Use-after-free vulnerability in Microsoft Internet Explorer 6 through 11 allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via vectors related to the CMarkup::IsConnectedToPrimaryMarkup function, as exploited in the wild in April 2014.  NOTE: this iss"
+  },
+  {
+    "id": "CVE-2013-3897",
+    "publiee_le": "2013-10-09",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.7746,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS13-080",
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2013/10/08/ms13-080-addresses-two-vulnerabilities-under-limited-targeted-attacks.aspx"
+      }
+    ],
+    "description": "Use-after-free vulnerability in the CDisplayPointer class in mshtml.dll in Microsoft Internet Explorer 6 through 11 allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via crafted JavaScript code that uses the onpropertychange event handler, as exploite"
+  },
+  {
+    "id": "CVE-2013-3918",
+    "publiee_le": "2013-11-12",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.7387,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS13-090",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "https://www.microsoft.com/en-us/msrc/blog/2013/11/technical-details-of-the-targeted-attack-using-ie-vulnerability-cve-2013-3918/"
+      }
+    ],
+    "description": "The InformationCardSigninHelper Class ActiveX control in icardie.dll in Microsoft Windows XP SP2 and SP3, Windows Server 2003 SP2, Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, Windows Server 2012 Gold and R2, and Windows RT Gold and 8.1 allows remote "
+  },
+  {
+    "id": "CVE-2014-1812",
+    "publiee_le": "2014-05-14",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": 0.6512,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-025",
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2014/05/13/ms14-025-an-update-for-group-policy-preferences.aspx"
+      }
+    ],
+    "description": "The Group Policy implementation in Microsoft Windows Vista SP2, Windows Server 2008 SP2 and R2 SP1, Windows 7 SP1, Windows 8, Windows 8.1, and Windows Server 2012 Gold and R2 does not properly handle distribution of passwords, which allows remote authenticated users to obtain sensitive credential in"
+  },
+  {
+    "id": "CVE-2014-2817",
+    "publiee_le": "2014-08-12",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.2635,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-051",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-051"
+      }
+    ],
+    "description": "Microsoft Internet Explorer 6 through 11 allows remote attackers to gain privileges via a crafted web site, aka \"Internet Explorer Elevation of Privilege Vulnerability.\""
+  },
+  {
+    "id": "CVE-2014-4123",
+    "publiee_le": "2014-10-15",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.4713,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-056",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-056"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2014/10/14/accessing-risk-for-the-october-2014-security-updates.aspx"
+      }
+    ],
+    "description": "Microsoft Internet Explorer 7 through 11 allows remote attackers to gain privileges via a crafted web site, aka \"Internet Explorer Elevation of Privilege Vulnerability,\" as exploited in the wild in October 2014, a different vulnerability than CVE-2014-4124."
+  },
+  {
+    "id": "CVE-2014-4148",
+    "publiee_le": "",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-058",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-058"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2014-6332",
+    "publiee_le": "",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-064",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-064"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-2360",
+    "publiee_le": "",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-061",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-061"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-2426",
+    "publiee_le": "",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-078",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-078"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-4495",
+    "publiee_le": "2015-08-08",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.6856,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2707-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2707-1"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.mozilla.org/security/announce/2015/mfsa2015-78.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/topics/security/bulletinapr2016-2952098.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://blog.mozilla.org/security/2015/08/06/firefox-exploit-found-in-the-wild/"
+      }
+    ],
+    "description": "The PDF reader in Mozilla Firefox before 39.0.3, Firefox ESR 38.x before 38.1.1, and Firefox OS before 2.2 allows remote attackers to bypass the Same Origin Policy, and read arbitrary files or gain privileges, via vectors involving crafted JavaScript code and a native setter, as exploited in the wil"
+  },
+  {
+    "id": "CVE-2016-7200",
+    "publiee_le": "2016-11-10",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.8278,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-129",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-129"
+      }
+    ],
+    "description": "The Chakra JavaScript scripting engine in Microsoft Edge allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site, aka \"Scripting Engine Memory Corruption Vulnerability,\" a different vulnerability than CVE-2016-7201, CVE-2016-7202, CVE"
+  },
+  {
+    "id": "CVE-2016-7201",
+    "publiee_le": "2016-11-10",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.8,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.3"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows Server 2016"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-129",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-129"
+      }
+    ],
+    "description": "The Chakra JavaScript scripting engine in Microsoft Edge allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site, aka \"Scripting Engine Memory Corruption Vulnerability,\" a different vulnerability than CVE-2016-7200, CVE-2016-7202, CVE"
+  },
+  {
+    "id": "CVE-2014-3153",
+    "publiee_le": "2014-06-07",
+    "score": 7.8,
+    "gravite": "HIGH",
+    "vecteur": "LOCAL",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.3402,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 12.04",
+      "Ubuntu 14.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2237-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2237-1"
+      },
+      {
+        "id": "USN-2240-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2240-1"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/commit/?id=13fbca4c6ecd96ec1a1cfa2e4f2ce191fe928a5e"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/commit/?id=54a217887a7b658e2650c3feff22756ab80c7339"
+      }
+    ],
+    "description": "The futex_requeue function in kernel/futex.c in the Linux kernel through 3.14.5 does not ensure that calls have two different futex addresses, which allows local users to gain privileges via a crafted FUTEX_REQUEUE command that facilitates unsafe waiter modification."
+  },
+  {
+    "id": "CVE-2014-4113",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-058",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-058"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2014/10/14/accessing-risk-for-the-october-2014-security-updates.aspx"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2014-4114",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-060",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-060"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2014/10/14/accessing-risk-for-the-october-2014-security-updates.aspx"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2014-6352",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-064",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-064"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2014/11/11/assessing-risk-for-the-november-2014-security-updates.aspx"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "https://technet.microsoft.com/library/security/3010060"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-0016",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-004",
+        "editeur": "Microsoft",
+        "url": "http://packetstormsecurity.com/files/130201/MS15-004-Microsoft-Remote-Desktop-Services-Web-Proxy-IE-Sandbox-Escape.html"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-1671",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-044",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-044"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-2387",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-077",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-077"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-0151",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15",
+      "192.168.10.5"
+    ],
+    "logiciels_touches": [
+      "Windows 10",
+      "Windows 8.1"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-048",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-048"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-0185",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-059",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-059"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2013-7331",
+    "publiee_le": "",
+    "score": 6.5,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-052",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-052"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-0071",
+    "publiee_le": "",
+    "score": 6.5,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-009",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-009"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2014-0196",
+    "publiee_le": "2014-05-07",
+    "score": 5.5,
+    "gravite": "MEDIUM",
+    "vecteur": "LOCAL",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.2049,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 12.04",
+      "Ubuntu 14.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2196-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2196-1"
+      },
+      {
+        "id": "USN-2197-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2197-1"
+      },
+      {
+        "id": "USN-2198-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2198-1"
+      },
+      {
+        "id": "USN-2199-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2199-1"
+      }
+    ],
+    "description": "The n_tty_write function in drivers/tty/n_tty.c in the Linux kernel through 3.14.3 does not properly manage tty driver access in the \"LECHO & !OPOST\" case, which allows local users to cause a denial of service (memory corruption and system crash) or gain privileges by triggering a race condition inv"
+  },
+  {
+    "id": "CVE-2015-1635",
+    "publiee_le": "2015-04-14",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 1.0,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-034",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-034"
+      }
+    ],
+    "description": "HTTP.sys in Microsoft Windows 7 SP1, Windows Server 2008 R2 SP1, Windows 8, Windows 8.1, and Windows Server 2012 Gold and R2 allows remote attackers to execute arbitrary code via crafted HTTP requests, aka \"HTTP.sys Remote Code Execution Vulnerability.\""
+  },
+  {
+    "id": "CVE-2011-3402",
+    "publiee_le": "2011-11-04",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.7928,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS11-087",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-087"
+      },
+      {
+        "id": "MS12-034",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-034"
+      },
+      {
+        "id": "MS12-039",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-039"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://blogs.technet.com/b/msrc/archive/2011/11/03/microsoft-releases-security-advisory-2639658.aspx"
+      }
+    ],
+    "description": "Unspecified vulnerability in the TrueType font parsing engine in win32k.sys in the kernel-mode drivers in Microsoft Windows XP SP2 and SP3, Windows Server 2003 SP2, Windows Vista SP2, Windows Server 2008 SP2, R2, and R2 SP1, and Windows 7 Gold and SP1 allows remote attackers to execute arbitrary cod"
+  },
+  {
+    "id": "CVE-2012-1889",
+    "publiee_le": "2012-06-13",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.8352,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS12-043",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-043"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://technet.microsoft.com/security/advisory/2719615"
+      }
+    ],
+    "description": "Microsoft XML Core Services 3.0, 4.0, 5.0, and 6.0 accesses uninitialized memory locations, which allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site."
+  },
+  {
+    "id": "CVE-2012-4792",
+    "publiee_le": "2012-12-30",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.7882,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS13-008",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-008"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://technet.microsoft.com/security/advisory/2794220"
+      }
+    ],
+    "description": "Use-after-free vulnerability in Microsoft Internet Explorer 6 through 8 allows remote attackers to execute arbitrary code via a crafted web site that triggers access to an object that (1) was not properly allocated or (2) is deleted, as demonstrated by a CDwnBindInfo object, and exploited in the wil"
+  },
+  {
+    "id": "CVE-2013-1347",
+    "publiee_le": "2013-05-05",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.7774,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS13-038",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-038"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://technet.microsoft.com/security/advisory/2847140"
+      }
+    ],
+    "description": "Microsoft Internet Explorer 8 does not properly handle objects in memory, which allows remote attackers to execute arbitrary code by accessing an object that (1) was not properly allocated or (2) is deleted, as exploited in the wild in May 2013."
+  },
+  {
+    "id": "CVE-2013-2551",
+    "publiee_le": "2013-03-11",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": 0.741,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS13-037",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-037"
+      }
+    ],
+    "description": "Use-after-free vulnerability in Microsoft Internet Explorer 6 through 10 allows remote attackers to execute arbitrary code via a crafted web site that triggers access to a deleted object, as demonstrated by VUPEN during a Pwn2Own competition at CanSecWest 2013, aka \"Internet Explorer Use After Free "
+  },
+  {
+    "id": "CVE-2013-3163",
+    "publiee_le": "2013-07-10",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.7068,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS13-055",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-055"
+      }
+    ],
+    "description": "Microsoft Internet Explorer 8 through 10 allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site, aka \"Internet Explorer Memory Corruption Vulnerability,\" a different vulnerability than CVE-2013-3144 and CVE-2013-3151."
+  },
+  {
+    "id": "CVE-2014-6324",
+    "publiee_le": "",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-068",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-068"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2014/11/18/additional-information-about-cve-2014-6324.aspx"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-2419",
+    "publiee_le": "",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-065",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-065"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-2425",
+    "publiee_le": "",
+    "score": 8.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-065",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-065"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2012-4969",
+    "publiee_le": "",
+    "score": 8.1,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://technet.microsoft.com/security/advisory/2757760"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2012-0151",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS12-024",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-024"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2013-3660",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS13-053",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-053"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://secunia.com/advisories/53435"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2014-4077",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS14-078",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-078"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2014/11/11/assessing-risk-for-the-november-2014-security-updates.aspx"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-1701",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-051",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-051"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-6175",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.14",
+      "192.168.10.15"
+    ],
+    "logiciels_touches": [
+      "Windows 10"
+    ],
+    "bulletins": [
+      {
+        "id": "MS15-135",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-135"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2016-0040",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS16-014",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-014"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-0101",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0101",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0101"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2017-0199",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": true,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.8",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MSRC CVE-2017-0199",
+        "editeur": "Microsoft",
+        "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0199"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2013-3900",
+    "publiee_le": "",
+    "score": 5.5,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Windows 7 SP1",
+      "Windows 8.1"
+    ],
+    "bulletins": [
+      {
+        "id": "MS13-098",
+        "editeur": "",
+        "url": "http://blogs.technet.com/b/srd/archive/2013/12/10/ms13-098-update-to-enhance-the-security-of-authenticode.aspx"
+      },
+      {
+        "id": "MSRC CVE-2013-3900",
+        "editeur": "Microsoft",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2013-3900"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2015-0311",
+    "publiee_le": "2015-01-23",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.8532,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.5"
+    ],
+    "logiciels_touches": [
+      "Windows 8.1"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://helpx.adobe.com/security/products/flash-player/apsa15-01.html"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "https://technet.microsoft.com/library/security/2755801"
+      }
+    ],
+    "description": "Unspecified vulnerability in Adobe Flash Player through 13.0.0.262 and 14.x, 15.x, and 16.x through 16.0.0.287 on Windows and OS X and through 11.2.202.438 on Linux allows remote attackers to execute arbitrary code via unknown vectors, as exploited in the wild in January 2015."
+  },
+  {
+    "id": "CVE-2015-0313",
+    "publiee_le": "2015-02-02",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.9534,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.5"
+    ],
+    "logiciels_touches": [
+      "Windows 8.1"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://helpx.adobe.com/security/products/flash-player/apsa15-02.html"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "https://technet.microsoft.com/library/security/2755801"
+      }
+    ],
+    "description": "Use-after-free vulnerability in Adobe Flash Player before 13.0.0.269 and 14.x through 16.x before 16.0.0.305 on Windows and OS X and before 11.2.202.442 on Linux allows remote attackers to execute arbitrary code via unspecified vectors, as exploited in the wild in February 2015, a different vulnerab"
+  },
+  {
+    "id": "CVE-2010-0249",
+    "publiee_le": "2010-01-15",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.9194,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.8"
+    ],
+    "logiciels_touches": [
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS10-002",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-002"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://blogs.technet.com/msrc/archive/2010/01/14/security-advisory-979352.aspx"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://support.microsoft.com/kb/979352"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://www.microsoft.com/technet/security/advisory/979352.mspx"
+      }
+    ],
+    "description": "Use-after-free vulnerability in Microsoft Internet Explorer 6, 6 SP1, 7, and 8 on Windows 2000 SP4; Windows XP SP2 and SP3; Windows Server 2003 SP2; Windows Vista Gold, SP1, and SP2; Windows Server 2008 Gold, SP2, and R2; and Windows 7 allows remote attackers to execute arbitrary code by accessing a"
+  },
+  {
+    "id": "CVE-2010-3962",
+    "publiee_le": "",
+    "score": 8.1,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.8"
+    ],
+    "logiciels_touches": [
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS10-090",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-090"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://blogs.technet.com/b/msrc/archive/2010/11/02/microsoft-releases-security-advisory-2458511.aspx"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://secunia.com/advisories/42091"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://www.microsoft.com/technet/security/advisory/2458511.mspx"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2009-1123",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.8"
+    ],
+    "logiciels_touches": [
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS09-025",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-025"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2010-2568",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.8"
+    ],
+    "logiciels_touches": [
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS10-046",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-046"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://secunia.com/advisories/40647"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.kb.cert.org/vuls/id/940193"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://www.microsoft.com/technet/security/advisory/2286198.mspx"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2010-4398",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.8"
+    ],
+    "logiciels_touches": [
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS11-011",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-011"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://secunia.com/advisories/42356"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2013-3906",
+    "publiee_le": "",
+    "score": 7.8,
+    "gravite": "",
+    "vecteur": "",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": null,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.8"
+    ],
+    "logiciels_touches": [
+      "Windows Vista SP2"
+    ],
+    "bulletins": [
+      {
+        "id": "MS13-096",
+        "editeur": "Microsoft",
+        "url": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-096"
+      },
+      {
+        "id": null,
+        "editeur": "Microsoft",
+        "url": "http://technet.microsoft.com/security/advisory/2896666"
+      }
+    ],
+    "description": ""
+  },
+  {
+    "id": "CVE-2014-4404",
+    "publiee_le": "2014-09-18",
+    "score": 7.8,
+    "gravite": "HIGH",
+    "vecteur": "LOCAL",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.4892,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT6441",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT6441"
+      },
+      {
+        "id": "Apple HT6442",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT6442"
+      },
+      {
+        "id": "Apple HT204659",
+        "editeur": "",
+        "url": "https://support.apple.com/HT204659"
+      },
+      {
+        "id": "Apple HT6535",
+        "editeur": "",
+        "url": "https://support.apple.com/kb/HT6535"
+      }
+    ],
+    "description": "Heap-based buffer overflow in IOHIDFamily in Apple iOS before 8 and Apple TV before 7 allows attackers to execute arbitrary code in a privileged context via an application that provides crafted key-mapping properties."
+  },
+  {
+    "id": "CVE-2015-1130",
+    "publiee_le": "2015-04-10",
+    "score": 7.8,
+    "gravite": "HIGH",
+    "vecteur": "LOCAL",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 0.0989,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT204659",
+        "editeur": "",
+        "url": "https://support.apple.com/HT204659"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2015/Apr/msg00001.html"
+      }
+    ],
+    "description": "The XPC implementation in Admin Framework in Apple OS X before 10.10.3 allows local users to bypass authentication and obtain admin privileges via unspecified vectors."
+  },
+  {
+    "id": "CVE-2014-0160",
+    "publiee_le": "2014-04-07",
+    "score": 7.5,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": true,
+    "rancongiciel": false,
+    "epss": 1.0,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 12.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2165-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2165-1"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.openssl.org/news/secadv_20140407.txt"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/topics/security/cpujul2014-1972956.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/topics/security/opensslheartbleedcve-2014-0160-2188454.html"
+      }
+    ],
+    "description": "The (1) TLS and (2) DTLS implementations in OpenSSL 1.0.1 before 1.0.1g do not properly handle Heartbeat Extension packets, which allows remote attackers to obtain sensitive information from process memory via crafted packets that trigger a buffer over-read, as demonstrated by reading private keys, "
+  },
+  {
+    "id": "CVE-2011-3079",
+    "publiee_le": "2012-05-01",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0142,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [],
+    "description": "The Inter-process Communication (IPC) implementation in Google Chrome before 18.0.1025.168, as used in Mozilla Firefox before 38.0 and other products, does not properly validate messages, which has unspecified impact and attack vectors."
+  },
+  {
+    "id": "CVE-2014-1553",
+    "publiee_le": "2014-09-03",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0572,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.mozilla.org/security/announce/2014/mfsa2014-67.html"
+      }
+    ],
+    "description": "Multiple unspecified vulnerabilities in the browser engine in Mozilla Firefox before 32.0, Firefox ESR 31.x before 31.1, and Thunderbird 31.x before 31.1 allow remote attackers to cause a denial of service (memory corruption and application crash) or possibly execute arbitrary code via unknown vecto"
+  },
+  {
+    "id": "CVE-2014-1554",
+    "publiee_le": "2014-09-03",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0581,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.mozilla.org/security/announce/2014/mfsa2014-67.html"
+      }
+    ],
+    "description": "Multiple unspecified vulnerabilities in the browser engine in Mozilla Firefox before 32.0 allow remote attackers to cause a denial of service (memory corruption and application crash) or possibly execute arbitrary code via unknown vectors."
+  },
+  {
+    "id": "CVE-2014-1562",
+    "publiee_le": "2014-09-03",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0558,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.mozilla.org/security/announce/2014/mfsa2014-67.html"
+      }
+    ],
+    "description": "Unspecified vulnerability in the browser engine in Mozilla Firefox before 32.0, Firefox ESR 24.x before 24.8 and 31.x before 31.1, and Thunderbird 24.x before 24.8 and 31.x before 31.1 allows remote attackers to cause a denial of service (memory corruption and application crash) or possibly execute "
+  },
+  {
+    "id": "CVE-2014-1563",
+    "publiee_le": "2014-09-03",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.058,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.mozilla.org/security/announce/2014/mfsa2014-68.html"
+      }
+    ],
+    "description": "Use-after-free vulnerability in the mozilla::DOMSVGLength::GetTearOff function in Mozilla Firefox before 32.0, Firefox ESR 31.x before 31.1, and Thunderbird 31.x before 31.1 allows remote attackers to execute arbitrary code or cause a denial of service (heap memory corruption) via an SVG animation w"
+  },
+  {
+    "id": "CVE-2015-1421",
+    "publiee_le": "2015-03-16",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0983,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 12.04",
+      "Ubuntu 14.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2541-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2541-1"
+      },
+      {
+        "id": "USN-2542-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2542-1"
+      },
+      {
+        "id": "USN-2545-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2545-1"
+      },
+      {
+        "id": "USN-2546-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2546-1"
+      }
+    ],
+    "description": "Use-after-free vulnerability in the sctp_assoc_update function in net/sctp/associola.c in the Linux kernel before 3.18.8 allows remote attackers to cause a denial of service (slab corruption and panic) or possibly have unspecified other impact by triggering an INIT collision that leads to improper h"
+  },
+  {
+    "id": "CVE-2015-2722",
+    "publiee_le": "2015-07-06",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0614,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2656-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2656-1"
+      },
+      {
+        "id": "USN-2656-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2656-2"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.mozilla.org/security/announce/2015/mfsa2015-65.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1166924"
+      }
+    ],
+    "description": "Use-after-free vulnerability in the CanonicalizeXPCOMParticipant function in Mozilla Firefox before 39.0 and Firefox ESR 31.x before 31.8 and 38.x before 38.1 allows remote attackers to execute arbitrary code via vectors involving attachment of an XMLHttpRequest object to a shared worker."
+  },
+  {
+    "id": "CVE-2015-2724",
+    "publiee_le": "2015-07-06",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0583,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2656-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2656-1"
+      },
+      {
+        "id": "USN-2656-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2656-2"
+      },
+      {
+        "id": "USN-2673-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2673-1"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.mozilla.org/security/announce/2015/mfsa2015-59.html"
+      }
+    ],
+    "description": "Multiple unspecified vulnerabilities in the browser engine in Mozilla Firefox before 39.0, Firefox ESR 31.x before 31.8 and 38.x before 38.1, and Thunderbird before 38.1 allow remote attackers to cause a denial of service (memory corruption and application crash) or possibly execute arbitrary code v"
+  },
+  {
+    "id": "CVE-2015-2725",
+    "publiee_le": "2015-07-06",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0601,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2656-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2656-1"
+      },
+      {
+        "id": "USN-2656-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2656-2"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.mozilla.org/security/announce/2015/mfsa2015-59.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1056410"
+      }
+    ],
+    "description": "Multiple unspecified vulnerabilities in the browser engine in Mozilla Firefox before 39.0, Firefox ESR 38.x before 38.1, and Thunderbird before 38.1 allow remote attackers to cause a denial of service (memory corruption and application crash) or possibly execute arbitrary code via unknown vectors."
+  },
+  {
+    "id": "CVE-2015-2726",
+    "publiee_le": "2015-07-06",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0601,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Firefox 31.0"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2656-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2656-1"
+      },
+      {
+        "id": "USN-2656-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2656-2"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.mozilla.org/security/announce/2015/mfsa2015-59.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=1132265"
+      }
+    ],
+    "description": "Multiple unspecified vulnerabilities in the browser engine in Mozilla Firefox before 39.0 allow remote attackers to cause a denial of service (memory corruption and application crash) or possibly execute arbitrary code via unknown vectors."
+  },
+  {
+    "id": "CVE-2015-8104",
+    "publiee_le": "2015-11-16",
+    "score": 10.0,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0248,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 12.04",
+      "Ubuntu 14.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2840-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2840-1"
+      },
+      {
+        "id": "USN-2841-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2841-1"
+      },
+      {
+        "id": "USN-2841-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2841-2"
+      },
+      {
+        "id": "USN-2842-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2842-1"
+      }
+    ],
+    "description": "The KVM subsystem in the Linux kernel through 4.2.6, and Xen 4.3.x through 4.6.x, allows guest OS users to cause a denial of service (host OS panic or hang) by triggering many #DB (aka Debug) exceptions, related to svm.c."
+  },
+  {
+    "id": "CVE-2014-9761",
+    "publiee_le": "2016-04-19",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0551,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 12.04",
+      "Ubuntu 14.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2985-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2985-1"
+      },
+      {
+        "id": "USN-2985-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2985-2"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://www.sourceware.org/ml/libc-alpha/2016-02/msg00502.html"
+      }
+    ],
+    "description": "Multiple stack-based buffer overflows in the GNU C Library (aka glibc or libc6) before 2.23 allow context-dependent attackers to cause a denial of service (application crash) or possibly execute arbitrary code via a long argument to the (1) nan, (2) nanf, or (3) nanl function."
+  },
+  {
+    "id": "CVE-2016-0705",
+    "publiee_le": "2016-03-03",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.2633,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19",
+      "192.168.10.51"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 12.04",
+      "Ubuntu 14.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2914-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2914-1"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://openssl.org/news/secadv/20160301.txt"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpuapr2016v3-2985753.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpujul2016-2881720.html"
+      }
+    ],
+    "description": "Double free vulnerability in the dsa_priv_decode function in crypto/dsa/dsa_ameth.c in OpenSSL 1.0.1 before 1.0.1s and 1.0.2 before 1.0.2g allows remote attackers to cause a denial of service (memory corruption) or possibly have unspecified other impact via a malformed DSA private key."
+  },
+  {
+    "id": "CVE-2016-1580",
+    "publiee_le": "2016-05-13",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0348,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2956-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2956-1"
+      }
+    ],
+    "description": "The setup_snappy_os_mounts function in the ubuntu-core-launcher package before 1.0.27.1 improperly determines the mount point of bind mounts when using snaps, which might allow remote attackers to obtain sensitive information or gain privileges via a snap with a name starting with \"ubuntu-core.\""
+  },
+  {
+    "id": "CVE-2016-7117",
+    "publiee_le": "2016-10-10",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.2356,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/commit/?id=34b88a68f26a75e4fded796f1a49c40f82234b7d"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://source.android.com/security/bulletin/2016-10-01.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.kernel.org/pub/linux/kernel/v4.x/ChangeLog-4.5.2"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://github.com/torvalds/linux/commit/34b88a68f26a75e4fded796f1a49c40f82234b7d"
+      }
+    ],
+    "description": "Use-after-free vulnerability in the __sys_recvmmsg function in net/socket.c in the Linux kernel before 4.5.2 allows remote attackers to execute arbitrary code via vectors involving a recvmmsg system call that is mishandled during error processing."
+  },
+  {
+    "id": "CVE-2016-9841",
+    "publiee_le": "2017-05-23",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0755,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-4246-1",
+        "editeur": "Ubuntu",
+        "url": "https://usn.ubuntu.com/4246-1/"
+      },
+      {
+        "id": "USN-4292-1",
+        "editeur": "Ubuntu",
+        "url": "https://usn.ubuntu.com/4292-1/"
+      }
+    ],
+    "description": "inffast.c in zlib 1.2.8 might allow context-dependent attackers to have unspecified impact by leveraging improper pointer arithmetic."
+  },
+  {
+    "id": "CVE-2016-9843",
+    "publiee_le": "2017-05-23",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.06,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-4246-1",
+        "editeur": "Ubuntu",
+        "url": "https://usn.ubuntu.com/4246-1/"
+      },
+      {
+        "id": "USN-4292-1",
+        "editeur": "Ubuntu",
+        "url": "https://usn.ubuntu.com/4292-1/"
+      }
+    ],
+    "description": "The crc32_big function in crc32.c in zlib 1.2.8 might allow context-dependent attackers to have unspecified impact via vectors involving big-endian CRC calculation."
+  },
+  {
+    "id": "CVE-2016-4971",
+    "publiee_le": "2016-06-30",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.4606,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-3012-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-3012-1"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://git.savannah.gnu.org/cgit/wget.git/commit/?id=e996e322ffd42aaa051602da182d03178d0f13e1"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.gnu.org/archive/html/info-gnu/2016-06/msg00004.html"
+      }
+    ],
+    "description": "GNU wget before 1.18 allows remote servers to write to arbitrary files by redirecting a request from HTTP to a crafted FTP resource."
+  },
+  {
+    "id": "CVE-2016-5131",
+    "publiee_le": "2016-07-23",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0225,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-3041-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-3041-1"
+      }
+    ],
+    "description": "Use-after-free vulnerability in libxml2 through 2.9.4, as used in Google Chrome before 52.0.2743.82, allows remote attackers to cause a denial of service or possibly have unspecified other impact via vectors related to the XPointer range-to function."
+  },
+  {
+    "id": "CVE-2016-9840",
+    "publiee_le": "2017-05-23",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0488,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-4246-1",
+        "editeur": "Ubuntu",
+        "url": "https://usn.ubuntu.com/4246-1/"
+      },
+      {
+        "id": "USN-4292-1",
+        "editeur": "Ubuntu",
+        "url": "https://usn.ubuntu.com/4292-1/"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://github.com/madler/zlib/commit/6a043145ca6e9c55184013841a67b2fef87e44c0"
+      }
+    ],
+    "description": "inftrees.c in zlib 1.2.8 might allow context-dependent attackers to have unspecified impact by leveraging improper pointer arithmetic."
+  },
+  {
+    "id": "CVE-2016-9842",
+    "publiee_le": "2017-05-23",
+    "score": 8.8,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.052,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-4246-1",
+        "editeur": "Ubuntu",
+        "url": "https://usn.ubuntu.com/4246-1/"
+      },
+      {
+        "id": "USN-4292-1",
+        "editeur": "Ubuntu",
+        "url": "https://usn.ubuntu.com/4292-1/"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.openwall.com/lists/oss-security/2016/12/05/21"
+      }
+    ],
+    "description": "The inflateMark function in inflate.c in zlib 1.2.8 might allow context-dependent attackers to have unspecified impact via vectors involving left shifts of negative integers."
+  },
+  {
+    "id": "CVE-2016-1762",
+    "publiee_le": "2016-03-24",
+    "score": 8.1,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0613,
+    "nb_actifs_touches": 3,
+    "actifs_touches": [
+      "192.168.10.12",
+      "192.168.10.16",
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 16.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2994-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2994-1"
+      }
+    ],
+    "description": "The xmlNextChar function in libxml2 before 2.9.4 allows remote attackers to cause a denial of service (heap-based buffer over-read) via a crafted XML document."
+  },
+  {
+    "id": "CVE-2015-8778",
+    "publiee_le": "2016-04-19",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0574,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.17",
+      "192.168.10.19"
+    ],
+    "logiciels_touches": [
+      "Ubuntu 14.04"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-2985-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2985-1"
+      },
+      {
+        "id": "USN-2985-2",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-2985-2"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://www.sourceware.org/ml/libc-alpha/2016-02/msg00502.html"
+      }
+    ],
+    "description": "Integer overflow in the GNU C Library (aka glibc or libc6) before 2.23 allows context-dependent attackers to cause a denial of service (application crash) or possibly execute arbitrary code via the size argument to the __hcreate_r function, which triggers out-of-bounds heap-memory access."
+  },
+  {
+    "id": "CVE-2017-3512",
+    "publiee_le": "2017-04-24",
+    "score": 8.3,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.028,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Java 8 mise à jour 121"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpuapr2017-3236618.html"
+      }
+    ],
+    "description": "Vulnerability in the Java SE component of Oracle Java SE (subcomponent: AWT). Supported versions that are affected are Java SE: 7u131 and 8u121. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Java SE. Successful attacks req"
+  },
+  {
+    "id": "CVE-2017-3533",
+    "publiee_le": "2017-04-24",
+    "score": 3.7,
+    "gravite": "LOW",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0299,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Java 8 mise à jour 121"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpuapr2017-3236618.html"
+      }
+    ],
+    "description": "Vulnerability in the Java SE, Java SE Embedded, JRockit component of Oracle Java SE (subcomponent: Networking). Supported versions that are affected are Java SE: 6u141, 7u131 and 8u121; Java SE Embedded: 8u121; JRockit: R28.3.13. Difficult to exploit vulnerability allows unauthenticated attacker wit"
+  },
+  {
+    "id": "CVE-2017-3544",
+    "publiee_le": "2017-04-24",
+    "score": 3.7,
+    "gravite": "LOW",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0198,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Java 8 mise à jour 121"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpuapr2017-3236618.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://source.android.com/security/bulletin/2017-07-01"
+      }
+    ],
+    "description": "Vulnerability in the Java SE, Java SE Embedded, JRockit component of Oracle Java SE (subcomponent: Networking). Supported versions that are affected are Java SE: 6u141, 7u131 and 8u121; Java SE Embedded: 8u121; JRockit: R28.3.13. Difficult to exploit vulnerability allows unauthenticated attacker wit"
+  },
+  {
+    "id": "CVE-2017-3539",
+    "publiee_le": "2017-04-24",
+    "score": 3.1,
+    "gravite": "LOW",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0199,
+    "nb_actifs_touches": 2,
+    "actifs_touches": [
+      "192.168.10.5",
+      "192.168.10.9"
+    ],
+    "logiciels_touches": [
+      "Java 8 mise à jour 121"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpuapr2017-3236618.html"
+      }
+    ],
+    "description": "Vulnerability in the Java SE, Java SE Embedded component of Oracle Java SE (subcomponent: Security). Supported versions that are affected are Java SE: 6u141, 7u131 and 8u121; Java SE Embedded: 8u121. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple "
+  },
+  {
+    "id": "CVE-2010-0055",
+    "publiee_le": "2010-03-30",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0198,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT4077",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT4077"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2010//Mar/msg00001.html"
+      }
+    ],
+    "description": "xar in Apple Mac OS X 10.5.8 does not properly validate package signatures, which allows attackers to have an unspecified impact via a modified package."
+  },
+  {
+    "id": "CVE-2010-0508",
+    "publiee_le": "2010-03-30",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0154,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT4077",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT4077"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2010//Mar/msg00001.html"
+      }
+    ],
+    "description": "Mail in Apple Mac OS X before 10.6.3 does not disable the filter rules associated with a deleted mail account, which has unspecified impact and attack vectors."
+  },
+  {
+    "id": "CVE-2010-1119",
+    "publiee_le": "2010-03-25",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.1936,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT4196",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT4196"
+      },
+      {
+        "id": "Apple HT4220",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT4220"
+      },
+      {
+        "id": "Apple HT4225",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT4225"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2010//Jun/msg00002.html"
+      }
+    ],
+    "description": "Use-after-free vulnerability in WebKit in Apple Safari before 5.0 on Mac OS X 10.5 through 10.6 and Windows, Safari before 4.1 on Mac OS X 10.4, and Safari on Apple iPhone OS allows remote attackers to execute arbitrary code or cause a denial of service (application crash), or read the SMS database "
+  },
+  {
+    "id": "CVE-2011-3046",
+    "publiee_le": "2012-03-09",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0435,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT5282",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5282"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://code.google.com/p/chromium/issues/detail?id=117226"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://code.google.com/p/chromium/issues/detail?id=117230"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://googlechromereleases.blogspot.com/2012/03/chrome-stable-channel-update.html"
+      }
+    ],
+    "description": "The extension subsystem in Google Chrome before 17.0.963.78 does not properly handle history navigation, which allows remote attackers to execute arbitrary code by leveraging a \"Universal XSS (UXSS)\" issue."
+  },
+  {
+    "id": "CVE-2014-1314",
+    "publiee_le": "2014-04-23",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0312,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8"
+    ],
+    "bulletins": [],
+    "description": "WindowServer in Apple OS X through 10.9.2 does not prevent session creation by a sandboxed application, which allows attackers to bypass the sandbox protection mechanism and execute arbitrary code via a crafted application."
+  },
+  {
+    "id": "CVE-2014-1318",
+    "publiee_le": "2014-04-23",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0208,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8"
+    ],
+    "bulletins": [],
+    "description": "The Intel Graphics Driver in Apple OS X through 10.9.2 does not properly validate a certain pointer, which allows attackers to execute arbitrary code via a crafted application."
+  },
+  {
+    "id": "CVE-2014-1373",
+    "publiee_le": "2014-07-01",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0289,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Mac OS X 10.5.8"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT6296",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT6296"
+      }
+    ],
+    "description": "Intel Graphics Driver in Apple OS X before 10.9.4 does not properly restrict an unspecified OpenGL API call, which allows attackers to execute arbitrary code via a crafted application."
+  },
+  {
+    "id": "CVE-2015-5780",
+    "publiee_le": "2015-10-09",
+    "score": 10.0,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0234,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT205265",
+        "editeur": "",
+        "url": "https://support.apple.com/HT205265"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2015/Sep/msg00007.html"
+      }
+    ],
+    "description": "The Safari Extensions implementation in Apple Safari before 9 does not require user confirmation before replacing an installed extension, which has unspecified impact and attack vectors."
+  },
+  {
+    "id": "CVE-2017-3167",
+    "publiee_le": "2017-06-20",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.2023,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Apache 2.4.18"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html"
+      }
+    ],
+    "description": "In Apache httpd 2.2.x before 2.2.33 and 2.4.x before 2.4.26, use of the ap_get_basic_auth_pw() by third-party modules outside of the authentication phase may lead to authentication requirements being bypassed."
+  },
+  {
+    "id": "CVE-2017-3169",
+    "publiee_le": "2017-06-20",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.1995,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Apache 2.4.18"
+    ],
+    "bulletins": [],
+    "description": "In Apache httpd 2.2.x before 2.2.33 and 2.4.x before 2.4.26, mod_ssl may dereference a NULL pointer when third-party modules call ap_hook_process_connection() during an HTTP request to an HTTPS port."
+  },
+  {
+    "id": "CVE-2017-7679",
+    "publiee_le": "2017-06-20",
+    "score": 9.8,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.3934,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Apache 2.4.18"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html"
+      }
+    ],
+    "description": "In Apache httpd 2.2.x before 2.2.33 and 2.4.x before 2.4.26, mod_mime can read one byte past the end of a buffer when sending a malicious Content-Type response header."
+  },
+  {
+    "id": "CVE-2016-4734",
+    "publiee_le": "2016-09-25",
+    "score": 9.6,
+    "gravite": "CRITICAL",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0327,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT207142",
+        "editeur": "",
+        "url": "https://support.apple.com/HT207142"
+      },
+      {
+        "id": "Apple HT207143",
+        "editeur": "",
+        "url": "https://support.apple.com/HT207143"
+      },
+      {
+        "id": "Apple HT207157",
+        "editeur": "",
+        "url": "https://support.apple.com/HT207157"
+      }
+    ],
+    "description": "WebKit in Apple iOS before 10, Safari before 10, and tvOS before 10 allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via a crafted web site, a different vulnerability than CVE-2016-4611, CVE-2016-4730, CVE-2016-4733, and CVE-2016-4735."
+  },
+  {
+    "id": "CVE-2011-2825",
+    "publiee_le": "2011-08-29",
+    "score": 9.3,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0235,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [],
+    "description": "Use-after-free vulnerability in Google Chrome before 13.0.782.215 allows remote attackers to cause a denial of service or possibly have unspecified other impact via vectors involving custom fonts."
+  },
+  {
+    "id": "CVE-2011-3081",
+    "publiee_le": "2012-05-01",
+    "score": 9.3,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0315,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT5400",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5400"
+      },
+      {
+        "id": "Apple HT5485",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5485"
+      },
+      {
+        "id": "Apple HT5503",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5503"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://code.google.com/p/chromium/issues/detail?id=121899"
+      }
+    ],
+    "description": "Use-after-free vulnerability in Google Chrome before 18.0.1025.168 allows remote attackers to cause a denial of service or possibly have unspecified other impact via vectors related to the floating of elements, a different vulnerability than CVE-2011-3078."
+  },
+  {
+    "id": "CVE-2012-0682",
+    "publiee_le": "2012-07-25",
+    "score": 9.3,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0369,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT5400",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5400"
+      },
+      {
+        "id": "Apple HT5485",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5485"
+      },
+      {
+        "id": "Apple HT5503",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5503"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2012/Jul/msg00000.html"
+      }
+    ],
+    "description": "WebKit, as used in Apple Safari before 6.0, allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption and application crash) via a crafted web site, a different vulnerability than other WebKit CVEs listed in APPLE-SA-2012-07-25-1."
+  },
+  {
+    "id": "CVE-2012-0683",
+    "publiee_le": "2012-07-25",
+    "score": 9.3,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0369,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT5400",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5400"
+      },
+      {
+        "id": "Apple HT5485",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5485"
+      },
+      {
+        "id": "Apple HT5503",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5503"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2012/Jul/msg00000.html"
+      }
+    ],
+    "description": "WebKit, as used in Apple Safari before 6.0, allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption and application crash) via a crafted web site, a different vulnerability than other WebKit CVEs listed in APPLE-SA-2012-07-25-1."
+  },
+  {
+    "id": "CVE-2012-1520",
+    "publiee_le": "2012-07-25",
+    "score": 9.3,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0365,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT5400",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5400"
+      },
+      {
+        "id": "Apple HT5485",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5485"
+      },
+      {
+        "id": "Apple HT5503",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5503"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2012/Jul/msg00000.html"
+      }
+    ],
+    "description": "WebKit, as used in Apple Safari before 6.0, allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption and application crash) via a crafted web site, a different vulnerability than other WebKit CVEs listed in APPLE-SA-2012-07-25-1."
+  },
+  {
+    "id": "CVE-2012-3589",
+    "publiee_le": "2012-07-25",
+    "score": 9.3,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0365,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT5400",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5400"
+      },
+      {
+        "id": "Apple HT5485",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5485"
+      },
+      {
+        "id": "Apple HT5503",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5503"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2012/Jul/msg00000.html"
+      }
+    ],
+    "description": "WebKit, as used in Apple Safari before 6.0, allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption and application crash) via a crafted web site, a different vulnerability than other WebKit CVEs listed in APPLE-SA-2012-07-25-1."
+  },
+  {
+    "id": "CVE-2012-3591",
+    "publiee_le": "2012-07-25",
+    "score": 9.3,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0369,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.25"
+    ],
+    "logiciels_touches": [
+      "Safari 5.0.6"
+    ],
+    "bulletins": [
+      {
+        "id": "Apple HT5400",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5400"
+      },
+      {
+        "id": "Apple HT5485",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5485"
+      },
+      {
+        "id": "Apple HT5503",
+        "editeur": "",
+        "url": "http://support.apple.com/kb/HT5503"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://lists.apple.com/archives/security-announce/2012/Jul/msg00000.html"
+      }
+    ],
+    "description": "WebKit, as used in Apple Safari before 6.0, allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption and application crash) via a crafted web site, a different vulnerability than other WebKit CVEs listed in APPLE-SA-2012-07-25-1."
+  },
+  {
+    "id": "CVE-2016-5387",
+    "publiee_le": "2016-07-19",
+    "score": 8.1,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.5572,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Apache 2.4.18"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-3038-1",
+        "editeur": "Ubuntu",
+        "url": "http://www.ubuntu.com/usn/USN-3038-1"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpujan2018-3236628.html"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/security-advisory/cpujul2017-3236622.html"
+      },
+      {
+        "id": null,
+        "editeur": "Apache",
+        "url": "https://www.apache.org/security/asf-httpoxy-response.txt"
+      }
+    ],
+    "description": "The Apache HTTP Server through 2.4.23 follows RFC 3875 section 4.1.18 and therefore does not protect applications from the presence of untrusted client data in the HTTP_PROXY environment variable, which might allow remote attackers to redirect an application's outbound HTTP traffic to an arbitrary p"
+  },
+  {
+    "id": "CVE-2015-8325",
+    "publiee_le": "2016-05-01",
+    "score": 7.8,
+    "gravite": "HIGH",
+    "vecteur": "LOCAL",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.006,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "OpenSSH 7.2p2"
+    ],
+    "bulletins": [],
+    "description": "The do_setup_env function in session.c in sshd in OpenSSH through 7.2p2, when the UseLogin feature is enabled and PAM is configured to read .pam_environment files in user home directories, allows local users to gain privileges by triggering a crafted environment for the /bin/login program, as demons"
+  },
+  {
+    "id": "CVE-2016-10012",
+    "publiee_le": "2017-01-05",
+    "score": 7.8,
+    "gravite": "HIGH",
+    "vecteur": "LOCAL",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0128,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "OpenSSH 7.2p2"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "https://github.com/openbsd/src/commit/3095060f479b86288e31c79ecbc5131a66bcd2f9"
+      }
+    ],
+    "description": "The shared memory manager (associated with pre-authentication compression) in sshd in OpenSSH before 7.4 does not ensure that a bounds check is enforced by all compilers, which might allows local users to gain privileges by leveraging access to a sandboxed privilege-separation process, related to th"
+  },
+  {
+    "id": "CVE-2016-10196",
+    "publiee_le": "2017-03-15",
+    "score": 7.5,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0521,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.8"
+    ],
+    "logiciels_touches": [
+      "Firefox 52.0"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://github.com/libevent/libevent/commit/329acc18a0768c21ba22522f01a5c7f46cacc4d5"
+      }
+    ],
+    "description": "Stack-based buffer overflow in the evutil_parse_sockaddr_port function in evutil.c in libevent before 2.1.6-beta allows attackers to cause a denial of service (segmentation fault) via vectors involving a long string in brackets in the ip_as_string argument."
+  },
+  {
+    "id": "CVE-2016-4979",
+    "publiee_le": "2016-07-06",
+    "score": 7.5,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.188,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Apache 2.4.18"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "Apache",
+        "url": "http://httpd.apache.org/security/vulnerabilities_24.html"
+      }
+    ],
+    "description": "The Apache HTTP Server 2.4.18 through 2.4.20, when mod_http2 and mod_ssl are enabled, does not properly recognize the \"SSLVerifyClient require\" directive for HTTP/2 request authorization, which allows remote attackers to bypass intended access restrictions by leveraging the ability to send multiple "
+  },
+  {
+    "id": "CVE-2016-6515",
+    "publiee_le": "2016-08-07",
+    "score": 7.5,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.5857,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "OpenSSH 7.2p2"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "https://github.com/openssh/openssh-portable/commit/fcd135c9df440bcd2d5870405ad3311743d78d97"
+      }
+    ],
+    "description": "The auth_password function in auth-passwd.c in sshd in OpenSSH before 7.3 does not limit password lengths for password authentication, which allows remote attackers to cause a denial of service (crypt CPU consumption) via a long string."
+  },
+  {
+    "id": "CVE-2016-8740",
+    "publiee_le": "2016-12-05",
+    "score": 7.5,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.7907,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Apache 2.4.18"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "",
+        "url": "https://github.com/apache/httpd/commit/29c63b786ae028d82405421585e91283c8fa0da3"
+      }
+    ],
+    "description": "The mod_http2 module in the Apache HTTP Server 2.4.17 through 2.4.23, when the Protocols configuration includes h2 or h2c, does not restrict request-header length, which allows remote attackers to cause a denial of service (memory consumption) via crafted CONTINUATION frames in an HTTP/2 request."
+  },
+  {
+    "id": "CVE-2016-8858",
+    "publiee_le": "2016-12-09",
+    "score": 7.5,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.2946,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "OpenSSH 7.2p2"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/usr.bin/ssh/kex.c.diff?r1=1.126&r2=1.127&f=h"
+      },
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/usr.bin/ssh/kex.c?rev=1.127&content-type=text/x-cvsweb-markup"
+      },
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "https://ftp.openbsd.org/pub/OpenBSD/patches/6.0/common/013_ssh_kexinit.patch.sig"
+      },
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "https://github.com/openssh/openssh-portable/commit/ec165c392ca54317dbe3064a8c200de6531e89ad"
+      }
+    ],
+    "description": "The kex_input_kexinit function in kex.c in OpenSSH 6.x and 7.x through 7.3 allows remote attackers to cause a denial of service (memory consumption) by sending many duplicate KEXINIT requests.  NOTE: a third party reports that \"OpenSSH upstream does not consider this as a security issue.\""
+  },
+  {
+    "id": "CVE-2016-10009",
+    "publiee_le": "2017-01-05",
+    "score": 7.3,
+    "gravite": "HIGH",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.3743,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "OpenSSH 7.2p2"
+    ],
+    "bulletins": [
+      {
+        "id": "USN-3538-1",
+        "editeur": "Ubuntu",
+        "url": "https://usn.ubuntu.com/3538-1/"
+      },
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "https://github.com/openbsd/src/commit/9476ce1dd37d3c3218d5640b74c34c65e5f4efe5"
+      }
+    ],
+    "description": "Untrusted search path vulnerability in ssh-agent.c in ssh-agent in OpenSSH before 7.4 allows remote attackers to execute arbitrary local PKCS#11 modules by leveraging control over a forwarded agent-socket."
+  },
+  {
+    "id": "CVE-2016-10010",
+    "publiee_le": "2017-01-05",
+    "score": 7.0,
+    "gravite": "HIGH",
+    "vecteur": "LOCAL",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.0424,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "OpenSSH 7.2p2"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "https://github.com/openbsd/src/commit/c76fac666ea038753294f2ac94d310f8adece9ce"
+      }
+    ],
+    "description": "sshd in OpenSSH before 7.4, when privilege separation is not used, creates forwarded Unix-domain sockets as root, which might allow local users to gain privileges via unspecified vectors, related to serverloop.c."
+  },
+  {
+    "id": "CVE-2016-3115",
+    "publiee_le": "2016-03-22",
+    "score": 6.4,
+    "gravite": "MEDIUM",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.3553,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "OpenSSH 7.2p2"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "http://www.openssh.com/txt/x11fwd.adv"
+      },
+      {
+        "id": null,
+        "editeur": "",
+        "url": "http://www.oracle.com/technetwork/topics/security/ovmbulletinjul2016-3090546.html"
+      }
+    ],
+    "description": "Multiple CRLF injection vulnerabilities in session.c in sshd in OpenSSH before 7.2p2 allow remote authenticated users to bypass intended shell-command restrictions via crafted X11 forwarding data, related to the (1) do_authenticated1 and (2) session_x11_req functions."
+  },
+  {
+    "id": "CVE-2016-10011",
+    "publiee_le": "2017-01-05",
+    "score": 6.2,
+    "gravite": "MEDIUM",
+    "vecteur": "LOCAL",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.011,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "OpenSSH 7.2p2"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "https://github.com/openbsd/src/commit/ac8147a06ed2e2403fb6b9a0c03e618a9333c0e9"
+      }
+    ],
+    "description": "authfile.c in sshd in OpenSSH before 7.4 does not properly consider the effects of realloc on buffer contents, which might allow local users to obtain sensitive private-key information by leveraging access to a privilege-separated child process."
+  },
+  {
+    "id": "CVE-2016-1546",
+    "publiee_le": "2016-07-06",
+    "score": 5.9,
+    "gravite": "MEDIUM",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.1592,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "Apache 2.4.18"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "Apache",
+        "url": "http://httpd.apache.org/security/vulnerabilities_24.html"
+      }
+    ],
+    "description": "The Apache HTTP Server 2.4.17 and 2.4.18, when mod_http2 is enabled, does not limit the number of simultaneous stream workers for a single HTTP/2 connection, which allows remote attackers to cause a denial of service (stream-processing outage) via modified flow-control windows."
+  },
+  {
+    "id": "CVE-2016-6210",
+    "publiee_le": "2017-02-13",
+    "score": 5.9,
+    "gravite": "MEDIUM",
+    "vecteur": "NETWORK",
+    "dans_kev": false,
+    "rancongiciel": false,
+    "epss": 0.8981,
+    "nb_actifs_touches": 1,
+    "actifs_touches": [
+      "192.168.10.50"
+    ],
+    "logiciels_touches": [
+      "OpenSSH 7.2p2"
+    ],
+    "bulletins": [
+      {
+        "id": null,
+        "editeur": "OpenSSH",
+        "url": "https://www.openssh.com/txt/release-7.3"
+      }
+    ],
+    "description": "sshd in OpenSSH before 7.3, when SHA256 or SHA512 are used for user password hashing, uses BLOWFISH hashing on a static password when the username does not exist, which allows remote attackers to enumerate users by leveraging the timing difference between responses when a large password is provided."
+  }
+]

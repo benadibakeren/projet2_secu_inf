@@ -71,9 +71,14 @@ def correctifs_de_la_machine(actif: dict, maximum: int = 8) -> list[str]:
 
 
 def recommandations_par_regles(actif: dict) -> list[dict]:
-    """Recommandations qui découlent directement des faits. Chacune dit pourquoi."""
+    """
+    Recommandations qui découlent directement des faits. Chacune dit pourquoi.
+    Couvre les 5 axes demandés par l'énoncé : correctifs, mises à jour de versions,
+    segmentation réseau, activation du MFA et renforcement des configurations.
+    """
     risque = actif["risque"]
     recos = []
+    comptes_humains = [c for c in actif.get("comptes_utilises", []) if not c.endswith("$")]
 
     if risque.get("compromission_probable"):
         recos.append({
@@ -84,8 +89,7 @@ def recommandations_par_regles(actif: dict) -> list[dict]:
             "cves": [],
         })
 
-    # Failles KEV parmi les plus menaçantes, complétées par les autres failles KEV de la machine
-    # (une faille KEV locale peut être hors des 5 plus menaçantes, ex. Dirty COW sur le serveur web).
+    # 1. Application de correctifs : failles KEV + failles graves
     kev = [c for c in risque["cves_a_traiter"] if c["dans_kev"]]
     deja = {c["id"] for c in kev}
     for c in sorted(actif.get("cves_kev", []), key=lambda c: -(c.get("score") or 0)):
@@ -113,6 +117,7 @@ def recommandations_par_regles(actif: dict) -> list[dict]:
             "cves": [c["id"] for c in autres],
         })
 
+    # 2. Mise à jour des versions logicielles / fin de support
     for l in actif["logiciels"]:
         fin = fin_de_support(l)
         if fin and fin <= config.DATE_CAPTURE:
@@ -124,6 +129,17 @@ def recommandations_par_regles(actif: dict) -> list[dict]:
                 "cves": [],
             })
 
+    apps_a_maj = [l["nom"] for l in actif["logiciels"] if l["cpe"].startswith("cpe:2.3:a:")]
+    if apps_a_maj and (kev or autres):
+        recos.append({
+            "priorite": "court terme",
+            "action": f"Mettre à jour les applications exposées ou clientes ({', '.join(apps_a_maj)}) "
+                      f"vers une version corrigée.",
+            "justification": "Les versions observées présentent des vulnérabilités connues.",
+            "cves": [],
+        })
+
+    # 3. Renforcement des configurations (ports exposés, SMBv1, pare-feu local)
     sensibles = [p for p in actif["ports_exposes"] if p in config.PORTS_SENSIBLES]
     if sensibles:
         noms = ", ".join(f"{config.PORTS_SENSIBLES[p]} ({p})" for p in sensibles)
@@ -133,6 +149,44 @@ def recommandations_par_regles(actif: dict) -> list[dict]:
                       f"ou à une liste d'adresses autorisées.",
             "justification": "Ces services d'administration ou de transfert de fichiers sont "
                              "utilisés depuis Internet, ce qui les expose aux attaques par force brute.",
+            "cves": [],
+        })
+
+    cves_smb1 = {c["id"] for c in actif.get("cves_kev", [])} & set(config.BULLETINS_COMPLEMENTAIRES["MS17-010"]["cves"])
+    if cves_smb1 or 445 in actif.get("ports_ouverts", []):
+        recos.append({
+            "priorite": "court terme",
+            "action": "Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB "
+                      "et restreindre le pare-feu local aux seuls flux nécessaires.",
+            "justification": "SMBv1 est le vecteur d'EternalBlue (MS17-010) et favorise la propagation sur le réseau interne.",
+            "cves": sorted(cves_smb1)[:2],
+        })
+    elif risque["cves_a_traiter"]:
+        recos.append({
+            "priorite": "court terme",
+            "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux "
+                      "entrants non nécessaires et désactiver les services inutilisés.",
+            "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+            "cves": [],
+        })
+
+    # 4. Activation du MFA
+    if actif["role"] in ("Contrôleur de domaine", "Serveur web", "Serveur d'administration (SSH)") or comptes_humains:
+        cible_mfa = f" pour les comptes {', '.join(comptes_humains)}" if comptes_humains else " pour les accès d'administration"
+        recos.append({
+            "priorite": "moyen terme",
+            "action": f"Activer l'authentification multifacteur (MFA){cible_mfa} et renforcer la politique de mots de passe.",
+            "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+            "cves": [],
+        })
+
+    # 5. Segmentation réseau
+    if actif["role"] != "Poste de travail" or risque.get("compromission_probable") or len(kev) >= 3:
+        zone = "un VLAN serveur dédié (DMZ ou zone d'administration)" if actif["role"] != "Poste de travail" else "un VLAN utilisateurs cloisonné"
+        recos.append({
+            "priorite": "moyen terme",
+            "action": f"Segmenter le réseau en plaçant cet actif dans {zone} avec filtrage inter-zones.",
+            "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
             "cves": [],
         })
 
@@ -213,27 +267,42 @@ def fiche_pour_llm(actif: dict, recos: list[dict]) -> dict:
     }
 
 
+MOTIF_CVE = re.compile(r"CVE-\d{4}-\d{4,7}")
 MOTIF_BULLETIN = re.compile(r"\b(?:Apple HT\d+|MS\d{2}-\d{3}|USN-\d{3,5}-\d+|RHSA-\d{4}:\d{4,5}|DSA-\d{3,5}(?:-\d+)?)\b")
 
 
 def verifier_cves(plan: dict, connues: set[str], bulletins_connus: set[str] = frozenset()) -> list[str]:
     """
-    Retire du plan les CVE et les bulletins que l'agent 3 n'a pas trouvés.
-    Un LLM peut inventer un identifiant qui a l'air vrai : on ne garde que ceux vérifiés.
+    Retire du plan (résumé, actions et justifications) les CVE et les bulletins que l'agent 3
+    n'a pas trouvés. Un LLM peut inventer un identifiant qui a l'air vrai : on ne garde que ceux vérifiés.
     Renvoie les identifiants retirés.
     """
     inventees = set()
+
+    # Vérification du résumé général
+    resume = plan.get("resume", "")
+    for f in set(MOTIF_CVE.findall(resume)) - connues:
+        inventees.add(f)
+        resume = resume.replace(f, "[CVE retirée : non vérifiée]")
+    for b in set(MOTIF_BULLETIN.findall(resume)) - bulletins_connus:
+        inventees.add(b)
+        resume = resume.replace(b, "[bulletin retiré : non vérifié]")
+    plan["resume"] = resume
+
+    # Vérification de chaque action et de sa justification
     for a in plan["actions"]:
-        cites = set(a.get("cves") or []) | set(re.findall(r"CVE-\d{4}-\d{4,7}", a.get("action", "")))
+        cites_action = set(MOTIF_CVE.findall(a.get("action", "")))
+        cites_justif = set(MOTIF_CVE.findall(a.get("justification", "")))
+        cites = set(a.get("cves") or []) | cites_action | cites_justif
         faux = cites - connues
         inventees |= faux
-        a["cves"] = sorted((set(a.get("cves") or []) | cites) - faux)
-        for f in faux:
-            a["action"] = a["action"].replace(f, "[CVE retirée : non vérifiée]")
+        a["cves"] = sorted((set(a.get("cves") or []) | cites_action) - faux)
         for champ in ("action", "justification"):
+            for f in faux:
+                a[champ] = a.get(champ, "").replace(f, "[CVE retirée : non vérifiée]")
             for b in set(MOTIF_BULLETIN.findall(a.get(champ, ""))) - bulletins_connus:
                 inventees.add(b)
-                a[champ] = a[champ].replace(b, "[bulletin retiré : non vérifié]")
+                a[champ] = a.get(champ, "").replace(b, "[bulletin retiré : non vérifié]")
     return sorted(inventees)
 
 
@@ -241,11 +310,20 @@ CHAMPS_INTERNES = {"correctifs_disponibles_pour_failles_kev": "les correctifs di
                    "failles_les_plus_menacantes": "les failles les plus menaçantes",
                    "recommandations_des_regles": "les recommandations", "dans_kev": "KEV"}
 
+EXTRAPOLATIONS_INTERDITES = [
+    (re.compile(r"a probablement compromis d['’]autres (?:postes|machines|serveurs)", re.I),
+     "a balayé d'autres machines du réseau"),
+    (re.compile(r"a infecté d['’]autres (?:postes|machines|serveurs)", re.I),
+     "a cherché à atteindre d'autres machines du réseau"),
+]
+
 
 def _texte_propre(texte: str) -> str:
-    """Remplace les noms de champs que le LLM recopie parfois par des mots simples."""
+    """Nettoie les noms de champs internes et les extrapolations non prouvées du LLM."""
     for champ, mots in CHAMPS_INTERNES.items():
         texte = texte.replace(champ, mots)
+    for motif, remplacement in EXTRAPOLATIONS_INTERDITES:
+        texte = motif.sub(remplacement, texte)
     return texte
 
 
@@ -369,7 +447,8 @@ def regrouper_correctifs(plans: list[dict]) -> list[dict]:
                                                    -len(g["cves"]), g["ids"][0]))
 
 
-def ecrire_rapport(plans: list[dict], ecarts: dict, balayages: list[dict], chemin: Path) -> None:
+def ecrire_rapport(plans: list[dict], ecarts: dict, balayages: list[dict], chemin: Path,
+                   base_cve: list[dict] | None = None) -> None:
     """Assemble le rapport. Tous les chiffres viennent des données, pas du LLM."""
     compte = {}
     for p in plans:
@@ -429,6 +508,22 @@ def ecrire_rapport(plans: list[dict], ecarts: dict, balayages: list[dict], chemi
         if len(groupes) > 15:
             l += ["", f"*Et {len(groupes) - 15} autres groupes de bulletins, détaillés dans le tableau de bord.*"]
 
+    if base_cve:
+        nb_kev_uniques = sum(1 for c in base_cve if c["dans_kev"])
+        nb_ransom = sum(1 for c in base_cve if c["rancongiciel"])
+        l += ["", "## Base de connaissances des vulnérabilités détectées", "",
+              f"Catalogue consolidé sans doublon : **{len(base_cve)} CVE prioritaires ou exploitées** sur le parc, "
+              f"dont **{nb_kev_uniques}** présentes dans CISA KEV et **{nb_ransom}** utilisées par des campagnes de rançongiciels.",
+              "",
+              "| CVE | CVSS | KEV | EPSS | Machines touchées | Logiciels |",
+              "| --- | --- | --- | --- | --- | --- |"]
+        for c in base_cve[:10]:
+            epss_txt = f"{c['epss']:.2f}" if c.get("epss") is not None else "-"
+            l.append(f"| {c['id']} | {c['score'] or '-'} | {'oui' if c['dans_kev'] else ''} | {epss_txt} | "
+                     f"{c['nb_actifs_touches']} ({', '.join(c['actifs_touches'][:4])}"
+                     f"{' ...' if c['nb_actifs_touches'] > 4 else ''}) | "
+                     f"{', '.join(c['logiciels_touches'][:2])} |")
+
     l += ["", "## Plan d'action par actif", ""]
     for p in plans:
         l += [f"### {p['ip']} : {p['role']} ({p['niveau']}, score {p['score']})", "", p["plan"]["resume"], ""]
@@ -477,6 +572,7 @@ def executer(dossier_sortie: Path = config.DOSSIER_SORTIE, utiliser_llm: bool = 
     actifs = json.loads((dossier_sortie / "risques.json").read_text(encoding="utf-8"))
     ecarts = _lire(dossier_sortie / "ecarts_inventaire.json", {})
     balayages = _lire(dossier_sortie / "balayages.json", [])
+    base_cve = _lire(dossier_sortie / "base_connaissances_cve.json", [])
     client = creer_client() if utiliser_llm else None
 
     plans = []
@@ -485,7 +581,9 @@ def executer(dossier_sortie: Path = config.DOSSIER_SORTIE, utiliser_llm: bool = 
         connues = {c["id"] for c in actif["risque"]["cves_a_traiter"] + actif.get("cves_kev", [])}
         plan, methode, retirees = plan_par_regles(actif, recos), "règles", []
 
-        if client is not None and actif["risque"]["niveau"] in NIVEAUX_AVEC_LLM:
+        # On appelle aussi le LLM pour une machine "Faible" si elle a des failles KEV (ex. Mac obsolète)
+        pertinent_llm = actif["risque"]["niveau"] in NIVEAUX_AVEC_LLM or bool(actif.get("cves_kev"))
+        if client is not None and pertinent_llm:
             try:
                 plan = plan_par_llm(client, actif, recos)
                 bulletins_connus = set(ids_bulletins(actif["risque"]["cves_a_traiter"]
@@ -508,6 +606,6 @@ def executer(dossier_sortie: Path = config.DOSSIER_SORTIE, utiliser_llm: bool = 
 
     with open(dossier_sortie / "remediation.json", "w", encoding="utf-8") as f:
         json.dump(plans, f, indent=2, ensure_ascii=False)
-    ecrire_rapport(plans, ecarts, balayages, dossier_sortie / "rapport.md")
+    ecrire_rapport(plans, ecarts, balayages, dossier_sortie / "rapport.md", base_cve=base_cve)
     print(f"[Agent 5] Rapport écrit : {dossier_sortie / 'rapport.md'}")
     return plans

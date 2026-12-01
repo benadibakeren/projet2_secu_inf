@@ -188,10 +188,14 @@ if not risques:
     st.stop()
 
 inventaire = lire("inventaire.json", [])
+actifs_classes = {a["ip"]: a for a in lire("actifs_classes.json", [])}
+vulnerabilites_par_ip = {a["ip"]: a for a in lire("vulnerabilites.json", [])}
 remediation = {p["ip"]: p for p in lire("remediation.json", [])}
 balayages = lire("balayages.json", [])
 ecarts = lire("ecarts_inventaire.json", {})
 comptes = lire("comptes.json", [])
+base_cve = lire("base_connaissances_cve.json", [])
+relations = lire("relations.json", [])
 
 onglets = st.tabs(["Vue d'ensemble", "Inventaire", "Graphe des dépendances",
                    "Vulnérabilités et risques", "Recommandations", "Évaluation", "À propos"])
@@ -324,8 +328,11 @@ with onglets[2]:
         df = liens.assign(source=liens["source"].map(nom), target=liens["target"].map(nom))
         df = df[df["source"] != df["target"]].groupby(["source", "target"], as_index=False)["poids"].sum()
         seuil = st.slider("Masquer les liens de moins de N connexions", 1, 500, 20)
-        avec_comptes = st.toggle("Afficher les comptes utilisateurs", value=False, disabled=not comptes,
-                                 help="Relations compte → machine, à partir des journaux Zeek")
+        c_tog1, c_tog2 = st.columns(2)
+        avec_comptes = c_tog1.toggle("Afficher les comptes utilisateurs", value=False, disabled=not comptes,
+                                     help="Relations compte → machine, à partir des journaux Zeek")
+        avec_services = c_tog2.toggle("Afficher les services et applications exposés", value=False,
+                                      help="Relations machine → port/service offert sur le réseau")
         df = df[df["poids"] >= seuil]
         scanners = {b["source"] for b in balayages}
 
@@ -339,6 +346,8 @@ with onglets[2]:
             # les machines reliées à un compte sont toujours dessinées, même sous le seuil
             noeuds |= {ip for c in comptes if c["type"] == "utilisateur"
                        for ip in c["machines_sources"] if ip in internes}
+        if avec_services:
+            noeuds |= {ip for ip, r_ip in internes.items() if r_ip["ports_ouverts"]}
         for n in sorted(noeuds):
             if n == "Internet":
                 dot.append('"Internet" [shape=ellipse, style=filled, fillcolor="#1e293b", '
@@ -360,18 +369,41 @@ with onglets[2]:
                     if ip in internes:
                         dot.append(f'"compte:{c["nom"]}" -> "{ip}" [style=dashed, color="#a78bfa", '
                                    f'arrowhead=none];')
+        if avec_services:
+            for ip_srv, r_srv in internes.items():
+                for port in r_srv["ports_ouverts"][:6]:
+                    nom_p = config.PORTS_INDICES.get(port, f"Port {port}")
+                    nid = f"srv:{ip_srv}:{port}"
+                    dot.append(f'"{nid}" [label="{port} · {nom_p}", shape=note, style=filled, '
+                               f'fillcolor="#38bdf8", fontcolor="#0b0f17", fontsize=9];')
+                    dot.append(f'"{ip_srv}" -> "{nid}" [style=dotted, color="#38bdf8", arrowhead=none];')
         maxi = df["poids"].max() if not df.empty else 1
         for _, l in df.iterrows():
             epaisseur = 0.5 + 3 * l["poids"] / maxi
             dot.append(f'"{l["source"]}" -> "{l["target"]}" [penwidth={epaisseur:.1f}, '
                        f'tooltip="{int(l["poids"])} connexions"];')
         dot.append("}")
-        st.graphviz_chart("\n".join(dot))
+        try:
+            st.graphviz_chart("\n".join(dot))
+        except Exception:
+            st.info("Rendu graphique indisponible : consulter le tableau des relations ci-dessous.")
         legende = " &nbsp; ".join(f"{pastille(n)}" for n in ORDRE)
         st.markdown(f"<div class='muted' style='font-size:.85rem'>{legende} &nbsp;·&nbsp; "
                     f"bord blanc épais = machine qui a balayé le réseau"
                     f"{' &nbsp;·&nbsp; violet = compte utilisateur (octogone : privilèges probables)' if avec_comptes else ''}"
+                    f"{' &nbsp;·&nbsp; bleu ciel = service / port ouvert' if avec_services else ''}"
                     f"</div>", unsafe_allow_html=True)
+
+        if relations:
+            st.markdown("<div class='section' style='margin-top:1.4rem'>Cartographie détaillée des relations "
+                        "(Utilisateurs ↔ Machines ↔ Services)</div>", unsafe_allow_html=True)
+            types_rel = ["Toutes"] + sorted({rel["relation"] for rel in relations})
+            filtre_rel = st.selectbox("Filtrer par type de relation", types_rel, key="filtre_rel")
+            lignes_rel = [rel for rel in relations if filtre_rel == "Toutes" or rel["relation"] == filtre_rel]
+            st.dataframe(pd.DataFrame(lignes_rel).rename(columns={
+                "source": "Source", "type_source": "Type source", "relation": "Relation",
+                "cible": "Cible", "type_cible": "Type cible", "detail": "Détail", "poids": "Volume",
+            }), hide_index=True, width="stretch")
 
 # ---------------------------------------------------------------------------
 # 4. Vulnérabilités et risques
@@ -441,6 +473,33 @@ with onglets[3]:
             "CVSS": st.column_config.NumberColumn(format="%.1f"),
             "Menace": st.column_config.ProgressColumn(min_value=0, max_value=1, format="%.2f"),
             "Lien": st.column_config.LinkColumn("Bulletin", display_text="ouvrir"),
+        })
+
+    if base_cve:
+        st.markdown("<div class='section' style='margin-top:1.5rem'>Base de connaissances consolidée des vulnérabilités</div>",
+                    unsafe_allow_html=True)
+        st.caption(f"{len(base_cve)} CVE uniques recensées sur l'ensemble du parc "
+                   f"({sum(1 for c in base_cve if c['dans_kev'])} dans CISA KEV, "
+                   f"{sum(1 for c in base_cve if c['rancongiciel'])} liées à des rançongiciels).")
+        f1, f2 = st.columns([2, 1])
+        recherche_cve = f1.text_input("Rechercher une CVE, un logiciel ou un mot-clé", "", key="rech_kb")
+        kev_seul = f2.toggle("Uniquement CISA KEV", value=False, key="kev_kb")
+        filtrees = [
+            c for c in base_cve
+            if (not kev_seul or c["dans_kev"])
+            and (not recherche_cve or recherche_cve.lower() in (
+                f"{c['id']} {' '.join(c['logiciels_touches'])} {c['description']}".lower()))
+        ]
+        st.dataframe(pd.DataFrame([{
+            "CVE": c["id"], "CVSS": c["score"], "KEV": "oui" if c["dans_kev"] else "",
+            "Rançongiciel": "oui" if c["rancongiciel"] else "", "EPSS": c["epss"],
+            "Machines": c["nb_actifs_touches"], "Adresses": ", ".join(c["actifs_touches"]),
+            "Logiciels": ", ".join(c["logiciels_touches"]),
+            "Bulletins": ", ".join(b["id"] for b in c.get("bulletins", []) if b.get("id")),
+            "Description": c["description"],
+        } for c in filtrees]), hide_index=True, width="stretch", column_config={
+            "CVSS": st.column_config.NumberColumn(format="%.1f"),
+            "EPSS": st.column_config.NumberColumn(format="%.4f"),
         })
 
 # ---------------------------------------------------------------------------
@@ -574,6 +633,35 @@ with onglets[6]:
     st.markdown(f"<div class='chaine'>{''.join(blocs)}</div>", unsafe_allow_html=True)
     st.caption("Bleu : code Python (exact, reproductible). Violet : LLM (jugement et rédaction), "
                "toujours encadré par des règles.")
+
+    st.markdown("<div class='section' style='margin-top:1.4rem'>Démonstration : parcours d'un actif à travers les 5 agents</div>",
+                unsafe_allow_html=True)
+    ip_demo = st.selectbox("Choisir une machine pour observer la sortie de chaque agent",
+                           [r["ip"] for r in risques], key="ip_demo_agents")
+    d_inv = next((a for a in inventaire if a["ip"] == ip_demo), {})
+    d_cls = actifs_classes.get(ip_demo, {}).get("classification", {})
+    d_vul = vulnerabilites_par_ip.get(ip_demo, {}).get("resume_vulnerabilites", {})
+    d_ris = next((r for r in risques if r["ip"] == ip_demo), {})
+    d_rem = remediation.get(ip_demo, {})
+    ports_txt = ", ".join(str(p["port"]) for p in d_inv.get("ports_ouverts", [])) or "aucun port serveur"
+    trace_demo = [
+        ("Agent 1 · Découverte", f"{d_inv.get('connexions_recues', 0)} connexions reçues, ports : {ports_txt}, "
+                                 f"comptes : {', '.join(d_inv.get('comptes_utilises', [])) or 'aucun'}."),
+        ("Agent 2 · Classification", f"Rôle : {d_cls.get('role', d_ris.get('role', '-'))} · "
+                                     f"Criticité {d_cls.get('criticite', d_ris.get('risque', {}).get('criticite', '-'))}/5 "
+                                     f"({d_cls.get('methode', '-')})."),
+        ("Agent 3 · Vulnérabilités", f"{d_vul.get('nb_cve', 0)} CVE connues à la date de capture, "
+                                     f"dont {d_vul.get('nb_kev', 0)} dans CISA KEV (CVSS max {d_vul.get('cvss_max', 0)})."),
+        ("Agent 4 · Risque", f"Niveau {d_ris.get('risque', {}).get('niveau', '-')} "
+                             f"(score {d_ris.get('risque', {}).get('score', 0)}/100). "
+                             f"{(d_ris.get('risque', {}).get('raisons') or [''])[0]}"),
+        ("Agent 5 · Remédiation", f"{len(d_rem.get('plan', {}).get('actions', []))} actions générées "
+                                  f"({d_rem.get('methode', '-')}), "
+                                  f"{len(d_rem.get('recommandations_regles', []))} constats par règles."),
+    ]
+    st.markdown("".join(
+        f"<div class='action' style='--c:#38bdf8'><b>{e(et)}</b><div class='j'>{e(desc)}</div></div>"
+        for et, desc in trace_demo), unsafe_allow_html=True)
 
     st.markdown("<div class='section'>Outils</div>", unsafe_allow_html=True)
     st.markdown("Python, pandas, networkx, Streamlit · API NVD 2.0, catalogue CISA KEV, EPSS (FIRST) · "

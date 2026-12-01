@@ -20,6 +20,27 @@
           "CVE-2016-7256",
           "CVE-2017-0143"
         ]
+      },
+      {
+        "priorite": "court terme",
+        "action": "Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.",
+        "justification": "SMBv1 est le vecteur d'EternalBlue (MS17-010) et favorise la propagation sur le réseau interne.",
+        "cves": [
+          "CVE-2017-0143",
+          "CVE-2017-0144"
+        ]
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les accès d'administration et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN serveur dédié (DMZ ou zone d'administration) avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -427,6 +448,33 @@
         "action": "Remplacer Windows Vista SP2 par une version maintenue.",
         "justification": "Plus aucun correctif de sécurité depuis le 2017-04-11 : les failles découvertes après cette date ne seront jamais corrigées.",
         "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 52.0, Java 8 mise à jour 131) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.",
+        "justification": "SMBv1 est le vecteur d'EternalBlue (MS17-010) et favorise la propagation sur le réseau interne.",
+        "cves": [
+          "CVE-2017-0143",
+          "CVE-2017-0144"
+        ]
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic2, guest et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -435,7 +483,7 @@
         {
           "priorite": "immédiate",
           "action": "Isoler la station du réseau, sauvegarder les journaux pour analyse, réinstaller le système d’exploitation et changer tous les mots de passe des comptes locaux.",
-          "justification": "Des outils d’attaque ont été détectés dans le trafic et la machine a probablement compromis d’autres postes.",
+          "justification": "Des outils d’attaque ont été détectés dans le trafic et la machine a balayé d'autres machines du réseau.",
           "cves": []
         },
         {
@@ -1464,9 +1512,33 @@
         ]
       },
       {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Apache 2.4.18, OpenSSH 7.2p2) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
         "priorite": "immédiate",
         "action": "Fermer l'accès depuis Internet à FTP (21), SSH (22), ou le limiter à un VPN ou à une liste d'adresses autorisées.",
         "justification": "Ces services d'administration ou de transfert de fichiers sont utilisés depuis Internet, ce qui les expose aux attaques par force brute.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.",
+        "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cicweb, root et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN serveur dédié (DMZ ou zone d'administration) avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
         "cves": []
       }
     ],
@@ -1566,6 +1638,33 @@
           "CVE-2011-3402",
           "CVE-2012-1889"
         ]
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 54.0, Java 8 mise à jour 121) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.",
+        "justification": "SMBv1 est le vecteur d'EternalBlue (MS17-010) et favorise la propagation sur le réseau interne.",
+        "cves": [
+          "CVE-2017-0143",
+          "CVE-2017-0144"
+        ]
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic1 et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -2621,6 +2720,33 @@
           "CVE-2015-1635",
           "CVE-2017-8543"
         ]
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 54.0, Java 8 mise à jour 121) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.",
+        "justification": "SMBv1 est le vecteur d'EternalBlue (MS17-010) et favorise la propagation sur le réseau interne.",
+        "cves": [
+          "CVE-2017-0143",
+          "CVE-2017-0144"
+        ]
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic3 et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -3532,6 +3658,33 @@
           "CVE-2016-7201",
           "CVE-2016-7256"
         ]
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 54.0) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.",
+        "justification": "SMBv1 est le vecteur d'EternalBlue (MS17-010) et favorise la propagation sur le réseau interne.",
+        "cves": [
+          "CVE-2017-0143",
+          "CVE-2017-0144"
+        ]
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic5 et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -4112,6 +4265,33 @@
           "CVE-2016-7201",
           "CVE-2016-7256"
         ]
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 54.0) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Durcir la configuration Windows : désactiver le protocole SMBv1, imposer la signature SMB et restreindre le pare-feu local aux seuls flux nécessaires.",
+        "justification": "SMBv1 est le vecteur d'EternalBlue (MS17-010) et favorise la propagation sur le réseau interne.",
+        "cves": [
+          "CVE-2017-0143",
+          "CVE-2017-0144"
+        ]
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic4 et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -4692,6 +4872,24 @@
         "action": "Remplacer Ubuntu 12.04 par une version maintenue.",
         "justification": "Plus aucun correctif de sécurité depuis le 2017-04-28 : les failles découvertes après cette date ne seront jamais corrigées.",
         "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 31.0) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.",
+        "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -4763,11 +4961,6 @@
             "id": null,
             "editeur": "",
             "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-          },
-          {
-            "id": null,
-            "editeur": "Red Hat",
-            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
           }
         ]
       },
@@ -4951,6 +5144,30 @@
           "CVE-2014-3153",
           "CVE-2016-5195"
         ]
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 31.0) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.",
+        "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic8 et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -5034,11 +5251,6 @@
             "id": null,
             "editeur": "",
             "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-          },
-          {
-            "id": null,
-            "editeur": "Red Hat",
-            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
           }
         ]
       },
@@ -5195,6 +5407,30 @@
           "CVE-2014-3153",
           "CVE-2016-5195"
         ]
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 31.0) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.",
+        "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic9 et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -5269,11 +5505,6 @@
             "id": null,
             "editeur": "",
             "url": "http://jvndb.jvn.jp/jvndb/JVNDB-2014-000126"
-          },
-          {
-            "id": null,
-            "editeur": "Red Hat",
-            "url": "https://bugzilla.redhat.com/show_bug.cgi?id=1141597"
           }
         ]
       },
@@ -5437,6 +5668,24 @@
           "CVE-2016-9841",
           "CVE-2016-9843"
         ]
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 54.0) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.",
+        "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic6, root et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
       }
     ],
     "plan": {
@@ -5541,6 +5790,30 @@
         "action": "Remplacer Mac OS X 10.5.8 par une version maintenue.",
         "justification": "Plus aucun correctif de sécurité depuis le 2011-06 : les failles découvertes après cette date ne seront jamais corrigées.",
         "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Safari 5.0.6) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.",
+        "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic1 et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
       }
     ],
     "plan": {
@@ -5569,6 +5842,30 @@
           "priorite": "court terme",
           "action": "Remplacer Mac OS X 10.5.8 par une version maintenue.",
           "justification": "Plus aucun correctif de sécurité depuis le 2011-06 : les failles découvertes après cette date ne seront jamais corrigées.",
+          "cves": []
+        },
+        {
+          "priorite": "court terme",
+          "action": "Mettre à jour les applications exposées ou clientes (Safari 5.0.6) vers une version corrigée.",
+          "justification": "Les versions observées présentent des vulnérabilités connues.",
+          "cves": []
+        },
+        {
+          "priorite": "court terme",
+          "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.",
+          "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+          "cves": []
+        },
+        {
+          "priorite": "moyen terme",
+          "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic1 et renforcer la politique de mots de passe.",
+          "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+          "cves": []
+        },
+        {
+          "priorite": "moyen terme",
+          "action": "Segmenter le réseau en plaçant cet actif dans un VLAN utilisateurs cloisonné avec filtrage inter-zones.",
+          "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
           "cves": []
         }
       ]
@@ -5699,6 +5996,24 @@
           "CVE-2016-9841",
           "CVE-2016-9843"
         ]
+      },
+      {
+        "priorite": "court terme",
+        "action": "Mettre à jour les applications exposées ou clientes (Firefox 54.0) vers une version corrigée.",
+        "justification": "Les versions observées présentent des vulnérabilités connues.",
+        "cves": []
+      },
+      {
+        "priorite": "court terme",
+        "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.",
+        "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+        "cves": []
+      },
+      {
+        "priorite": "moyen terme",
+        "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic7, root et renforcer la politique de mots de passe.",
+        "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+        "cves": []
       }
     ],
     "plan": {
@@ -5722,6 +6037,24 @@
             "CVE-2016-9841",
             "CVE-2016-9843"
           ]
+        },
+        {
+          "priorite": "court terme",
+          "action": "Mettre à jour les applications exposées ou clientes (Firefox 54.0) vers une version corrigée.",
+          "justification": "Les versions observées présentent des vulnérabilités connues.",
+          "cves": []
+        },
+        {
+          "priorite": "court terme",
+          "action": "Renforcer la configuration du système : activer le pare-feu hôte pour filtrer les flux entrants non nécessaires et désactiver les services inutilisés.",
+          "justification": "Réduit la surface d'attaque exploitable depuis le réseau interne.",
+          "cves": []
+        },
+        {
+          "priorite": "moyen terme",
+          "action": "Activer l'authentification multifacteur (MFA) pour les comptes cic7, root et renforcer la politique de mots de passe.",
+          "justification": "Protège les accès légitimes contre le vol d'identifiants et le rejeu sur le réseau.",
+          "cves": []
         }
       ]
     },
@@ -5767,6 +6100,12 @@
     ],
     "compromission_probable": false,
     "recommandations_regles": [
+      {
+        "priorite": "moyen terme",
+        "action": "Segmenter le réseau en plaçant cet actif dans un VLAN serveur dédié (DMZ ou zone d'administration) avec filtrage inter-zones.",
+        "justification": "Limite la portée d'un balayage ou d'un mouvement latéral en cas de compromission.",
+        "cves": []
+      },
       {
         "priorite": "court terme",
         "action": "Compléter l'inventaire : système, logiciels et versions installés.",

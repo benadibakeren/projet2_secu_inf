@@ -152,6 +152,16 @@ CPE_LOGICIELS_ZEEK = {
     "ProFTPD": "cpe:2.3:a:proftpd:proftpd",
 }
 
+# Domaines propres aux bulletins d'un éditeur de système : évite d'attacher un lien Apple
+# à une machine Ubuntu ou Windows quand la NVD ne fournit pas d'identifiant normalisé.
+DOMAINES_EDITEURS_SYSTEME = {
+    "microsoft": ("microsoft.com",),
+    "canonical": ("ubuntu.com", "launchpad.net"),
+    "debian": ("debian.org",),
+    "redhat": ("redhat.com",),
+    "apple": ("apple.com",),
+}
+
 # ---------------------------------------------------------------------------
 # Agent 4 : risque
 # ---------------------------------------------------------------------------
