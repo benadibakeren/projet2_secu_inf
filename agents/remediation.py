@@ -129,8 +129,12 @@ def recommandations_par_regles(actif: dict) -> list[dict]:
                 "cves": [],
             })
 
-    apps_a_maj = [l["nom"] for l in actif["logiciels"] if l["cpe"].startswith("cpe:2.3:a:")]
-    if apps_a_maj and (kev or autres):
+    # Seulement les applications qui ont elles-mêmes des failles à traiter : Firefox 54, par
+    # exemple, était la version à jour en juillet 2017.
+    logiciels_fautifs = {c["logiciel"] for c in risque["cves_a_traiter"]}
+    apps_a_maj = [l["nom"] for l in actif["logiciels"]
+                  if l["cpe"].startswith("cpe:2.3:a:") and l["nom"] in logiciels_fautifs]
+    if apps_a_maj:
         recos.append({
             "priorite": "court terme",
             "action": f"Mettre à jour les applications exposées ou clientes ({', '.join(apps_a_maj)}) "
@@ -170,9 +174,20 @@ def recommandations_par_regles(actif: dict) -> list[dict]:
             "cves": [],
         })
 
+    # Compte invité : partagé et anonyme, il se désactive (le MFA n'a pas de sens pour lui)
+    if "guest" in comptes_humains:
+        recos.append({
+            "priorite": "immédiate" if risque.get("compromission_probable") else "court terme",
+            "action": "Désactiver le compte invité (guest) dans le domaine.",
+            "justification": "Un compte invité partagé ne permet pas de savoir qui s'en sert ; "
+                             "il est utilisé depuis cette machine.",
+            "cves": [],
+        })
+    comptes_mfa = [c for c in comptes_humains if c != "guest"]
+
     # 4. Activation du MFA
-    if actif["role"] in ("Contrôleur de domaine", "Serveur web", "Serveur d'administration (SSH)") or comptes_humains:
-        cible_mfa = f" pour les comptes {', '.join(comptes_humains)}" if comptes_humains else " pour les accès d'administration"
+    if actif["role"] in ("Contrôleur de domaine", "Serveur web", "Serveur d'administration (SSH)") or comptes_mfa:
+        cible_mfa = f" pour les comptes {', '.join(comptes_mfa)}" if comptes_mfa else " pour les accès d'administration"
         recos.append({
             "priorite": "moyen terme",
             "action": f"Activer l'authentification multifacteur (MFA){cible_mfa} et renforcer la politique de mots de passe.",

@@ -115,3 +115,21 @@
 [Agent 5] 192.168.10.19 : essai 3 raté (RateLimitError)
 [Agent 5] 192.168.10.19 : on garde le plan par règles
 [Agent 5] 192.168.10.19    Moyen     1 actions  (règles)
+14 actifs classés. Machines attaquées selon les étiquettes :
+
+  IP               Rang  Niveau    Attaques reçues
+  192.168.10.50       3  Élevé     Web Attack - Brute Force (1507), Web Attack - XSS (652), Web Attack - Sql Injection (21)
+
+Machines internes qui ENVOIENT des attaques (donc compromises) selon les étiquettes :
+  192.168.10.8     repérée par nos agents   Infiltration (36)
+
+Signalées compromises à tort : aucune
+14 actifs classés. Machines attaquées selon les étiquettes :
+
+  IP               Rang  Niveau    Attaques reçues
+  192.168.10.50       3  Élevé     Web Attack - Brute Force (1507), Web Attack - XSS (652), Web Attack - Sql Injection (21)
+
+Machines internes qui ENVOIENT des attaques (donc compromises) selon les étiquettes :
+  192.168.10.8     repérée par nos agents   Infiltration (36)
+
+Signalées compromises à tort : aucune

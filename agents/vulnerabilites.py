@@ -422,9 +422,16 @@ def logiciels_de(actif: dict, declare: dict) -> list[dict]:
       - produit nouveau : il est ajouté
     """
     declares = [dict(l) for l in declare.get(actif["ip"], {}).get("logiciels", [])]
+    os_declare = next((l for l in declares if l["cpe"].startswith("cpe:2.3:o:")), None)
     for z in logiciels_zeek(actif):
         meme = next((l for l in declares if _produit(l["cpe"]) == _produit(z["cpe"])), None)
         if meme is None:
+            # Un AUTRE système que celui déclaré (ex. Windows 7 lu dans l'en-tête d'un outil
+            # d'attaque sur un poste Vista) : une machine n'a qu'un système, on ne l'ajoute pas
+            # pour ne pas compter ses failles en double. On le note pour vérification.
+            if z["cpe"].startswith("cpe:2.3:o:") and os_declare is not None:
+                os_declare.setdefault("autres_systemes_vus_par_zeek", []).append(z["nom"])
+                continue
             declares.append(z)
         elif meme["cpe"] == z["cpe"] or (z["cpe"].startswith("cpe:2.3:o:") and meme["cpe"].startswith(z["cpe"])):
             meme["source"] = "inventaire déclaré, confirmé par le trafic (Zeek)"
